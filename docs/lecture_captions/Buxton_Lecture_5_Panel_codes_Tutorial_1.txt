@@ -1,0 +1,2775 @@
+OK, good morning everybody.
+
+Today we're going to finish off
+the first part of the lecture
+
+course related to the equations
+
+of motion and. Simplifying
+them into more amenable ways
+
+for design purposes, and then
+we're going to in the second
+
+part of the session, go
+through tutorial sheet one.
+
+OK.
+
+So a reminder that what we've
+done up until now is we've taken
+
+the governing equations, which
+are the Navier Stokes equations.
+
+And I've hopefully persuaded you
+that these are two numerically
+
+expensive to justify solving
+them for design purposes.
+
+So to start with, we first
+simplified the Navier Stokes
+
+equations into the equation for
+the mean flow, which is known as
+
+the Rams equation, and then in
+
+addition to. That we further
+simplified them by making
+
+assumptions such as an inviscid
+flow, irrotational flow and also
+
+small perturbations, which means
+in effect we considered only
+
+slender wings, and under those
+assumptions we were able to
+
+reduce the Reynolds average
+navier Stokes equations to
+
+Laplace's equation, which is of
+course a linear partial
+
+differential equation. And
+the beauty of course, of
+
+linear partial differential
+equations is that we can
+
+superpose solutions together.
+
+And one way that you've seen in
+which we can solve these linear
+
+equations of motion in second
+year aerodynamics is to consider
+
+singularity's. So for example,
+in second year aerodynamics, do
+
+you consider things like a point
+source appoints sink or appoint
+
+Vortex? And what we're going to
+do now in 3rd year aerodynamics
+
+is we're going to expand the
+analysis to consider rather than
+
+a point source. We're going to
+consider online source. So here
+
+is a. Picture of a line
+source an which goes from
+
+region A to region B and
+it extends to Infinity and
+
+into and out of the page.
+
+And in the nomenclature of
+Anderson, the source strength is
+
+called Lambda, but in the nature
+in my notes it's called M.
+
+Essentially, the source strength
+varies along the line source.
+
+OK, so M is the source strength
+per unit length an. In my
+
+notation, X is the distance
+along the source. In Anderson's
+
+notation it's Lambda as a
+function of coordinate S, which
+
+moves along the source.
+
+Now for.
+
+I line source if we want to find
+out what the induced velocity
+
+is. At some point P. Then
+obviously what we need to do is
+
+we need to consider an
+infinitesimal portion of the
+
+line source which is going to be
+of size DS or DX in my notation.
+
+And of course the source
+
+strength. Of something which has
+source drink and per unit length
+
+would be M times DX and say that
+effectively induces a velocity
+
+at point P, and so if we want to
+know what the total induced
+
+velocity is due to the presence
+of this entire line source at
+
+point P, then of course we just
+need to integrate along the
+
+whole line source. In order to
+determine what the induced last
+
+he will be at point P.
+
+Now, why are we considering
+align source while the beauty of
+
+a line sources that I can deform
+this line source into any shape
+
+that I say wish. So for example,
+if I connect point A to point B
+
+and then deform it in some way,
+I can produce a airfoil shape.
+
+If I say wish. And of course
+this is what we're trying to do
+
+in this part of the course we're
+trying to devise methods to
+
+solve for the pressure
+distribution on an airfoil.
+
+Now.
+
+By virtue of the fact that we've
+made some simplifications to the
+
+equations of motion.
+
+Not least, the fact that we've
+assumed that the flow is
+
+inviscid. We've left ourselves
+in a bit of a tight spot because
+
+we no longer have a boundary
+condition, and in order to solve
+
+this differential equation, if
+you recall previously, we did an
+
+example on the Rans equation in
+a channel and the boundary
+
+condition we used was the no
+slip boundary condition. Now of
+
+course in an inviscid world the
+no slip boundary condition
+
+doesn't exist, So what we need
+to do is we need to define
+
+what's called a linearized
+boundary condition, which is a
+
+boundary condition to the
+linearized equations of motion.
+
+And we further linearized that
+an the linearized boundary
+
+condition states that
+essentially the velocity must be
+
+tangential to the aerofoil. OK,
+so there's a zero normal
+
+components of velocity along the
+airfoil, which means, for
+
+example, here we must have a
+
+stagnation point. And so
+therefore, if we know that this
+
+must be a stagnation point, if
+I've got velocity V Infinity
+
+here, then there must be some
+unique distribution of sources,
+
+Lambda S in Anderson's notation
+or MX in my notation. Which
+
+exactly enforces this linearized
+boundary condition of zero
+
+normal velocity at the edge of
+the airfoil section.
+
+So as you can imagine, obviously
+close to the leading edge of the
+
+airfoil, I would expect the
+source strength to be positive,
+
+IE the line source is acting as
+a source, in which case
+
+obviously fluid is going to be
+coming out in this direction,
+
+which will oppose the oncoming
+flow, which means we can get a
+
+stagnation point at the leading
+
+edge. But if close close to the
+trailing edge, I'm going to want
+
+to curve the streamlines down
+towards the trailing edge, and
+
+so I might therefore expect that
+I've got some kind of components
+
+of velocity in this direction,
+which means that I might expect
+
+my source strength to be
+negative, i.e. Round here the
+
+line source is acting as a sink
+rather than as a source, and so
+
+I can uniquely define.
+
+The.
+
+Anne saw strengths in order to
+enforce the linearized boundary
+
+condition, and that will give me
+if I know what the source
+
+strength is, then I know that
+I've enforced the boundary
+
+condition to say that the normal
+component of velocity is equal
+
+to zero. That will give me a
+unique solution for the
+
+tangential component of
+velocity, and as we saw in the
+
+previous lecture, the tangential
+velocity is what's going to
+
+determine the pressure
+
+coefficient. Of course, if I
+integrate the pressure
+
+coefficient around the whole
+airfoil, then that will give
+
+me the lift. This airfoil
+section is going to produce,
+
+so enforcing the linearized
+boundary condition
+
+ultimately leads to a
+specification for the
+
+tangential velocity and
+hence pressure distribution
+
+around the airfoil.
+
+Now.
+
+In reality, of course, we're not
+going to solve a continuously
+
+varying function and attacks. So
+what we do instead is we solve
+
+on a computer and therefore what
+we do is we discretize Arline,
+
+source into a series of panels,
+and each of these panels has a
+
+constant source strength per
+unit length, which is going to
+
+be M. But of course the source
+strength for each of these
+
+panels will be different.
+
+And so we do exactly the
+same process, but in the
+
+discretized fashion.
+
+And so we can essentially
+enforce the linearized boundary
+
+condition on this discretized
+aerofoil and therefore we can
+
+calculate the pressure
+distribution. But of course,
+
+because computers and prefer to
+calculate things in a discrete
+
+fashion. We're going to have to
+switch to panels of constant
+
+source strength, but each panel
+will have a different source
+
+strength around this particular
+geometry that we specify.
+
+Now.
+
+The way that we go about solving
+
+this is essentially. We need to
+find out what the influence of
+
+all of the panels that I've got
+in my discretisation. So in this
+
+particular case I've got M
+panels round my airfoil geometry
+
+and what we need to do is we
+need to try and work out what
+
+the influence of all of the M --
+1 panels are on each individual
+
+panel. So for example on this J
+panel here, what we would do is
+
+we would calculate the induced
+velocity according to panel one.
+
+On the control point of panel J,
+we would control the induced
+
+velocity due to panel 2 on the
+control points of panel J, Panel
+
+3, and so forth, and so on and
+so forth until we get all the
+
+way around to panel M and so I
+would have M -- 1 induced
+
+velocities on the control point
+from these N -- 1 panels I've
+
+also got. A induced lost in
+due to this panel itself.
+
+So in general I would have
+M unknowns in my equation.
+
+But of course I have empanels
+
+and so. At each panel I would go
+through a similar process where
+
+I would look to see what the
+influence of all the other
+
+panels are on the particular
+control points, and so I end up
+
+with a system of equations where
+
+I have. I'm an unknowns, but I
+have M equations which each
+
+contain the M unknowns and so I
+can therefore solve this in
+
+order to determine the
+registration on such a panel. So
+
+what we did in the last lecture.
+
+As we looked at how can I find
+out what the influence of 1
+
+panel is on another one?
+
+OK, and so the problem that
+we're looking at here is.
+
+Here is my discretized aerofoil
+geometry and I've got some panel
+
+Q and what I want to do is I
+want to find the influence of
+
+panel Q on some other panel
+which is panel P.
+
+And So what we need to do is we
+need to define the geometry of
+
+the particular problem. So here
+is panel Q and panel Q is of
+
+length Delta S. And I define a
+
+coordinate system. Based on the
+geometry of panel Q.
+
+So this is XQ and
+This is why key.
+
+And say my panel Q exists from
+minus Delta S onto to Delta S on
+
+2. What I then do is I
+then define the control point of
+
+panel P in this coordinate
+system. XQ&Y que OK, so it's the
+
+location of the control point of
+panel P, but written in the.
+
+In the corner system of
+panel Q and so that's what
+
+this position is here.
+
+OK, this is the control point of
+panel P and it's located at
+
+XPQ&YPQ which tells me that it's
+written in the Q coordinate
+
+system. So what I need to do is
+I need to define an
+
+infinitesimal portion of panel
+
+Q. Which is this guy here? An I
+can define a vector from this
+
+infinitesimal portion of panel Q
+to the control point of panel P,
+
+and this vector is called R as
+vector has magnitude or an. It's
+
+defined in terms of angle Theta,
+where Theta is an angle with
+
+respect to the XQ axis.
+
+And So what I can do is I
+can resolve the velocity.
+
+At the control point of panel
+paint, which is going to have a
+
+component in the XQ direction
+Anna component in the YQ
+
+direction. So this is purely a
+geometric problem at the moment.
+
+OK, so First things first, let's
+define this angle Theta, so
+
+using this right angle triangle
+which I've got here, I can say
+
+that Cos Theta is equal to this
+
+distance. Which is XPQ minus
+sigh because PSI is the location
+
+of this infinitesimal strip of
+
+panel Q. So this distance.
+
+Divided by the hypotenuse,
+so I've got X PQ minus site,
+
+which is this distance over
+R which is the hypotenuse.
+
+Simply, I can define sine, Theta
+as being this distance.
+
+Which is simply YPQ and then
+divided through by R, which is
+
+the magnitude of my vector R.
+
+And finally, using Pythagoras
+Theorem I can say that the
+
+magnitude. Of all, I can write
+R-squared is equal to this
+
+distance squared, which is XPQ
+squared minus sign squared plus
+
+this distance squared, which is
+why PQ squared.
+
+OK, so all of this is simply a
+geometrical problem based on the
+
+geometry of the airfoil that I'm
+trying to calculate the pressure
+
+distribution of and the
+discretization that I've done.
+
+So how I've specified panel Q
+and how I've specified panel P?
+
+Now we do essentially the only
+fluid mechanics in this whole
+
+problem. Which is that we
+say that the induced
+
+velocity U is the integral
+along the entire panel.
+
+Of an of X DX which have access
+the source rank per unit link so
+
+M of X times DX is the source
+strength of this individual
+
+individual infinitesimal strip
+divided by 2π R.
+
+Where R is the separation
+between the area of the panel
+
+that I'm considering and the
+point that I'm interested in
+
+calculating the velocity.
+
+So I can therefore right that my
+VXQ, which is the XQ components
+
+of velocity at the control point
+of panel Pi, can write in terms
+
+of M, which is the strength and
+source strength intensity of
+
+panel Q /, 2π, R and then times
+by Cos Theta. Because of course
+
+that's going to be the component
+which is in this direction.
+
+And so if I use these results
+that I've derived, so my results
+
+because theater, R-squared, etc.
+
+I can write my expression for
+the induced velocity VXQ, which
+
+looks something like this.
+
+And I can do a similar approach
+to get the YQ, which looks
+
+something like this. OK, so I've
+worked out what the induced
+
+velocity of XQ is, an what the
+YQ is on the control point of
+
+panel P. Do as I say to
+the influence of panel Q.
+
+And So what we can do is.
+
+We can derive an if I do a
+particular substitution for this
+
+integral. Obviously, I'll leave
+this as an exercise for you to
+
+do at home if you so wish.
+Here's the integral that we
+
+derived. I can find that the.
+
+If I evaluate this integral,
+I get that the XQ is equal to
+
+this expression here.
+
+Similarly.
+
+The expression that we derive
+for VYQ if I evaluate the
+
+integral I get an expression
+that looks something like this.
+
+So again, I slightly tricky
+integration, but nevertheless we
+
+can get what the induced
+velocity is on control.
+
+Point of panel P due to the
+influence of panel key.
+
+Now let's look at how
+we might implement this
+
+in a computer program.
+
+And in particular, what we're
+going to do is we're going to
+
+consider a computer program
+where we use source.
+
+Singularity is we're going to
+use are going to be sources,
+
+so each one of these panels
+is going to be a source of
+
+source intensity N.
+
+I've uploaded these onto the
+Blackboard page so you'll be
+
+able to download this slides.
+
+And I have a lot more page.
+
+OK, so First things first is
+we need to define the
+
+geometry of the problem.
+
+And so we always take the X axis
+to be the chord line of the
+
+airfoil. So you can see that my
+X axis is this and it runs
+
+through the cord of the
+aerofoil and I can choose the Y
+
+access to be any line that is
+perpendicular to the cord line.
+
+But of course I want the origin
+so XY is equal to 00 to be
+
+somewhere within the aerofoil.
+So First things first we define
+
+the coordinate system.
+
+Then what we need to do is
+we need to do our performer
+
+discretisation and we do
+that by selecting various
+
+points along the aerofoil.
+
+And of course your job as
+aeronautical engineers is going
+
+to be to work out what level of
+discretisation we can afford in
+
+our calculation. Now, of course,
+this is a trade off because the
+
+finer are discretisation is the
+more faithful or solution is
+
+going to be. But of course the
+more expensive the computation
+
+is going to be. So there's a
+fair tradeoff between accuracy
+
+and expense. Now, generally
+speaking, where we expect the
+
+pressure to change rapidly.
+
+We're going to need to have a
+much finer discretization than
+
+where we might expect the
+pressure to change more slowly.
+
+So, for example, we might
+expect to put much finer
+
+discretization close to the
+leading edge where is on this
+
+upper surface? Here we can
+afford to have a much coarser
+
+discretization.
+
+Nevertheless, I can put these
+various control points along
+
+the airfoil an I can change to
+put them wherever I say wish,
+
+but the only thing that's going
+to be important is one of the
+
+control points must be
+precisely at the trailing edge,
+
+and for the reason for that
+will become clear shortly.
+
+OK, So what I can then do
+having added on these these
+
+particular points is I can
+define my panels by joining
+
+these points together.
+
+OK, and so the first element
+
+will join. Ax not? Why not to
+X1Y1? The second panel will join
+
+X1Y1 to X TY2 and so on and so
+
+forth. Until I've got all of my
+panels around the airfoil.
+
+OK. Now we're going to define
+a tangential velocity.
+
+And our tangential velocity is
+going to be defined as being
+
+positive in the clockwise
+direction. So for example, on
+
+panel one my tangential velocity
+is going to be in that
+
+direction. An on panel to my
+tangential velocity is going to
+
+be in that direction of course,
+and so on and so forth, and so
+
+this is the important point when
+I get to the trailing edge.
+
+By using this clockwise sign
+convention, a positive
+
+tangential velocity on the panel
+just before the trailing edge is
+
+going to be defined like this.
+So I've got positive tendential
+
+lost in that direction. But then
+as I come round to the pressure
+
+surface of the airfoil.
+
+I'm following the clockwise
+positive sign convention, which
+
+means that a positive tangential
+velocity is going to be.
+
+Opposing this guy. So this
+is a really important point
+
+to remember.
+
+That we must follow this.
+
+Positive clockwise sign
+convention for defining
+
+or tangential velocities.
+
+OK then what we do is we define
+control points on the various
+
+panels and we Simply put our
+control points on the midpoints
+
+of the panels. So for example on
+panel one which joins Point X,
+
+not Y nought to X1Y one, I would
+
+define welcome. Troll point to
+be at the midway point of this
+
+particular panel. And I would
+do that for all of the panels
+
+around my aerofoil.
+
+OK, now what we need to do
+is we need to define the
+
+angles or the orientations
+of our various panels.
+
+So here we've got panel Q and
+here we've got panel P.
+
+OK, somewhere around our
+aerofoil now. The first thing to
+
+do is to define this inclination
+of the various panels and just
+
+to be difficult, we're going to
+retain the sort of standard
+
+mathematical sign convention
+that we're going to define
+
+angles being positive in the
+anticlockwise direction and so
+
+for example here is panel P.
+
+And so things are P is going to
+be defined as this angle here.
+
+Well, this is the a line
+parallel to the X axis and angle
+
+feet appears defined.
+
+I'm at the angle from the X axis
+to the cord line of panel P.
+
+Now, if I had a panel for
+example like an.
+
+This panel, her panel Q means to
+find my X axis as being positive
+
+clockwise and so here. For
+example, angle Theta Q is going
+
+to be an obtuse angle because I
+have to go from the X axis to
+
+the inside surface of the panel.
+
+So this will be angle theater Q.
+
+If, for example, I had a panel
+an on the trailing edge which
+
+did something like this, for
+example, I go to the inside
+
+portion of the panel so my
+ankle would become a reflex
+
+angle. I would go from the X
+axis all the way around.
+
+Here is the inside portion of
+the panel and so that would be
+
+a reflex angle. So remember
+that our angle is defined from
+
+the X axis to the inside
+portion of the panel.
+
+OK, now what we want to do is we
+want to solve for the problem
+
+that we looked at previously. So
+effectively we've got exactly
+
+the same problem is here. I want
+to find the influence of panel Q
+
+on the control point of panel P.
+
+And say what I want to do here
+is panel Qi want to find the
+
+induced velocity on the control
+point of panel P. And so I'm
+
+going to have a velocity VYQ.
+
+And the XQ.
+
+And these velocities are defined
+in the coordinate system of
+
+panel Q. What's going to be
+
+important is. The reason I'm
+doing this is I want to enforce
+
+my linearized boundary condition
+and my linearized boundary
+
+condition tells me that the
+normal component of velocity
+
+must be equal to 0, because the
+velocity along the panel has to
+
+be purely tangential. And So
+what I need to do is, having
+
+worked out what velocity VYQ
+is and what the velocity VXQ
+
+is either need to resolve that
+velocity vector into a VM
+
+component, which is the normal
+component of lost data panel
+
+P&VT components, which is the
+tangential component of
+
+velocity penalty.
+
+OK, so that's essentially
+the problem that we're
+
+seeking to solve.
+
+Now of course.
+
+From what we saw earlier, we
+able to find what the XQ is an
+
+we're able to find out what the
+the YQ is there. These given by
+
+these integral quantities here.
+
+And.
+
+As an exercise, you can derive
+how to evaluate these integrals
+
+so equation 3.119 is evaluating
+the integral for the XQ.
+
+An equation 3.23 is evaluating
+the integral for VYQ.
+
+So we can say that the XQ
+is equal to this guy, which
+
+is simply equation 3.19 and
+the YQ is this guy which is
+
+simply equation 3.23.
+
+And as I say, I do this for an
+all of the panels.
+
+So if I have an end panels.
+
+Then essentially I have an an
+velocities induced on the
+
+control point of each panel due
+to all end panels. And of course
+
+I then have any equations
+containing these unknowns and so
+
+I can write this system of
+equations in matrix form.
+
+Where I can say that the normal
+components of loste due to an
+
+panel P&Q can be given as
+follows, where I've got a PQ
+
+which is just some matrix.
+
+An A is what's known as the
+input. The matrix of influence
+
+coefficients. And that operates
+on the source strength Panel Q
+
+which is MQ.
+
+Similarly, the tangential
+velocity is given by BPQ.
+
+Which is the matrix of influence
+coefficients for the tangential
+
+velocities multiplied by the
+series of sources NQ.
+
+Answer Essentially we end
+up with N equations for an
+
+unknowns.
+
+And then we can solve this using
+classical matrix inversion type
+
+methods, so the most numerically
+efficient way to do this would
+
+be using something like Matlab
+where we can do matrix
+
+inversions. Now which equation
+are we trying to solve?
+
+OK, the equation that we're
+trying to solve is. We're
+
+trying to enforce the
+linearized boundary
+
+condition.
+
+OK, now what is the linearized
+boundary condition where the
+
+linearized boundary condition
+tells us that the normal
+
+component of velocity on each
+panel should be equal to 0.
+
+So essentially, if I write that
+down in matrix form, it looks
+
+something like this where an APQ
+is the matrix of influence
+
+coefficients for the normal
+component velocity. So if I sum
+
+overall end panels.
+
+I'm going to set that to be
+equal to 0 and of course
+
+what does that mean? Well,
+if I've got an incident for
+
+my aerofoil app of Alpha.
+
+So my airfoil is exposed to a
+velocity of free stream. You
+
+Infinity at incident Alpha.
+
+Then of course, an sign
+theater pay is going to Alpha
+
+minus sign of alcalinas
+theater P is going to give me
+
+my normal components of
+velocity.
+
+And so, as I say, the easiest
+way to solve such an equation is
+
+to simply use matrix inversion
+techniques, and so I can solve
+
+for my set of sources and Q
+simply by inverting matrix APQ
+
+and so this is the inverse of
+matrix a PQ.
+
+And if I do this then I can
+
+solve. Or my series of sources
+MQ so effectively I get a unique
+
+source strength for each panel.
+
+Online aerofoil OK and
+that has come by.
+
+Applying the linearized
+boundary condition.
+
+I think Mama has a question.
+
+OK, yes. Also I I can't see that
+on my chat some reason. But yeah
+
+please go ahead. Hi sorry it was
+just about the definition of
+
+therapy and feta Q on the
+sketch. So if I understood
+
+correctly, you go from the
+horizontal anticlockwise. Yeah,
+
+we arrive on the cord of the
+panel, but it has to be inside
+
+right exactly? Yeah, so we go
+from. So this is the X axis. And
+
+what we do is we go round
+anticlockwise until we reach the
+
+cord line of the panel.
+
+But it's the inside cord line.
+
+OK so here for example I need
+to go all the way around to
+
+the inside panel, but I'll
+draw a little sketch. Imagine
+
+I was looking at.
+
+At a panel like this,
+for example.
+
+Or close to the trailing edge of
+the airfoil. Then obviously in
+
+the inside means that my angle
+would have to go all the way
+
+around like this. That would
+become a reflex angle.
+
+OK, thank you so that's
+that's that's that's this
+
+example here, basically.
+
+Thanks OK sorry I didn't see
+your question on the chat so my
+
+apologies for missing that.
+
+No problem, thank you.
+
+So I'm honestly this will be a
+sort of general name for all of
+
+you and. If I can't see the
+the questions on the chat,
+
+please do feel free to turn
+your microphone on and
+
+interrupt me, because they
+know maybe there's some sort
+
+of technical problems I don't
+know.
+
+OK, So what we've done is we've
+enforced the linearized boundary
+
+condition, and by doing that,
+we've essentially solved for MQ,
+
+where MQ is the source strength
+of all the various panels.
+
+What we can now do is we can now
+solve for the tangential
+
+velocities, because as we saw.
+
+I can write my tangential
+velocity. Vt is equal to my
+
+input matrix of influence
+coefficient BPQ multiplied by
+
+the series of sources, which
+is MQ. So if I've already
+
+calculated MQ and I've already
+calculated B, then obviously
+
+it's relatively
+straightforward to therefore
+
+calculate my tangential
+velocities.
+
+No problem, I can see you've
+got a question. I'll answer
+
+that in one second.
+
+So what I can now do is give me.
+
+I can now calculate for my
+tangential velocities because
+
+I've solved for MQ and I've
+already got B and once I've got
+
+my tangential velocities. Along
+each of these panels, I can
+
+therefore solve for my.
+
+Pressure coefficients so my CP
+on panel P is simply 1 -- Q ^2
+
+on new Infinity squared.
+
+And once I've got my pressure
+coefficient on each of the
+
+panels, then of course I can
+integrate this pressure
+
+coefficient for the whole
+airfoil and I can calculate the
+
+force acting on the airfoil. Now
+question from Pablo and the Nyn
+
+matrix would die. The diagonal
+terms be the influence. Yes,
+
+exactly the influence of the
+
+panel on itself. Absolutely.
+
+That's correct.
+
+Now we have a problem. Of
+course. The problem is that
+
+we've used our sources.
+
+And we considered an airfoil
+which is at some incident Alpha.
+
+Now if the airfoil is lifting by
+virtue of the fact that the
+
+sources have not produced a
+
+circulation. We're going to have
+an unphysical answer for our
+
+particular airfoil, So what I
+mean by that is the tangential
+
+velocity component that we
+calculate for the panel just
+
+before the training edge.
+
+Is not going to be equal to the
+tangential velocity calculated
+
+an? Just the other side of the
+trailing edge. So in General
+
+Cutey is not equal to Q, T + 1,
+and if that's the case, it means
+
+that we haven't enforced the
+
+cutter condition. And if we
+haven't enforced the constant
+
+condition, it means we have an
+
+unphysical solution. Which
+means that effectively our
+
+solution is rubbish. Now we
+shouldn't really be surprised
+
+about this because we're
+trying to model a lifting
+
+airfoil with a series of
+sources, and of course, as
+
+you know, lifting airfoils
+have a circulation.
+
+OK so Ann.
+
+He was a good example of an
+airfoil that's producing lift
+
+now because it's producing some
+lift, there's a circulation
+
+around the airfoil, an according
+to Helmholtz law. Obviously,
+
+that means there must be some
+circulation left behind in the
+
+flow, and so those of you that
+have ever done any rowing when
+
+you start to pull back on the OR
+you can see you produce some
+
+vertices similar if you start to
+stare a Cup of tea, you will
+
+produce and vortices in the T
+all lifting bodies have a
+
+circulation associated to them.
+
+On an aircraft wing is no
+difference. If you don't
+
+believe me, here is an example
+of the trailing edge or
+
+wingtip vortex downstream of a
+lifting airfoil, and so
+
+therefore to enforce the
+cutter condition.
+
+We're going to have to add some
+circulation to the problem.
+
+So what we're going to do is
+we're going to do exactly the
+
+same as what we've just done.
+
+But what we're going to do now
+is, rather than considering some
+
+uniform flow of you Infinity,
+what we're going to do is we're
+
+going to take the same airfoil,
+which is being discretized in
+
+exactly the same way. So I have
+precisely the same panels on my
+
+airfoil. But now there's going
+to be no uniform flow.
+
+Instead, I'm going to put some
+point vortex somewhere inside
+
+the airfoil, and I'm going to
+workout what the induced
+
+velocity is on each of the
+control points of these various
+
+panels. Due to the fact that
+I've got some circulation inside
+
+the airfoil. Now we don't just
+choose any circulation.
+
+Obviously we are smart about
+this. We pick unit circulation,
+
+which means that the circulation
+normalized by you Infinity times
+
+C, which is of course.
+
+What parameterized the
+conditions of flights for this
+
+particular airfoil is equal to
+1, so I choose the circulation
+
+of gamoran you see, is equal to
+1, and I do exactly the same as
+
+what I've done before. I define
+a number of different sources.
+
+Along my different panels and I
+try and solve to find the
+
+sources that give me the same
+velocity distribution that I
+
+would calculate from this unit
+
+circulation. And so, again, I'm
+going to have some an.
+
+At. Tangential components of
+loste at this panel just this
+
+side of the trailing edge and
+this side on the other side of
+
+the trailing edge.
+
+Right now, if I send you to the
+wind tunnel to measure the lift
+
+on a particular wing, you're
+going to find a particular value
+
+an it's very, very unlikely that
+by sheer chance the value is
+
+going to be one. OK, unless I've
+specifically designed the
+
+airfoil to have a circulation of
+one, it seems unlikely it's
+
+going to have a circulation of
+one. It will have some value
+
+which depends on the geometry of
+the airfoil, and so when we do
+
+this solution approach for unit
+circulation we are again going
+
+to find that we do not enforce
+
+the cutting edition. We're
+going to find that the
+
+tangential velocity on this
+panel is not going to be the
+
+same as the tangential
+velocity on this panel.
+
+But what we can do?
+
+To enforce the counter condition
+is we can say OK, I know that
+
+I've got an aerofoil which is
+exposed in uniform velocity of
+
+you Infinity. And what I'm
+going to do is rather than
+
+adding unit circulation,
+I'm going to add K times.
+
+The unit circulation.
+
+And essentially what I'm going
+to do is I'm going to find the
+
+tangential velocities that I've
+calculated from the sources due
+
+to the point Vortex.
+
+I'm going to multiply them by
+K, and of course I can do
+
+this because this is a linear
+equation of motion and so I
+
+can superpose the solutions.
+
+And I'm going to add on top of
+those tangential velocities the
+
+tangential velocities which I've
+previously calculated due to the
+
+uniform free stream, and I'm
+going to set that equal to 0 at
+
+the trailing edge. So
+effectively what I'm going to do
+
+is, I'm going to.
+
+Specifically, choose K times the
+circulation of the.
+
+Circulation around my airfoil
+such that the K times the
+
+tangential last difference at
+the trailing edge.
+
+Due to these sources that I've
+calculated from the circulation.
+
+Plus the difference in
+tangential velocity that I've
+
+already calculated from the
+uniform freestream is equal to
+
+0. And of course, that is like
+enforcement of the cutter
+
+condition and if I do that then
+I can enforce the cotton
+
+condition an I can indeed find a
+solution that gives me a
+
+physical value for the lift that
+a particular aerofoil is going
+
+to choose. And of course there's
+a unique value of K that does
+
+this because as I say, if I send
+you away to the wind tunnel to
+
+measure the lift on a particular
+airport section, you're going to
+
+give me a unique answer, and so
+therefore there must be a unique
+
+value of K for a particular
+geometry of the airfoil.
+
+And indeed, what we can do is we
+can show that the lift
+
+coefficient for the airfoil is
+going to be simply 2 * K, where
+
+K is the multiplier that I use
+for my unit circulation.
+
+So I'm a quick refresher on
+what we've done because
+
+obviously when we implement
+this in a code, we need to
+
+have some kind of flow chart.
+
+So essentially we start off with
+designing some airfoil which has
+
+some particular geometry. I
+input the coordinates of my
+
+airfoil geometry. Then I
+calculate the various geometric
+
+parameters. So where the control
+points are and what the angles
+
+of the panels are, what the
+locations of the control points
+
+in the various panels are.
+
+Once I've done that, of course I
+can calculate my matrix of
+
+influence coefficients. I can
+then invert these matrices.
+
+And I can calculate my source
+strength due to the fact that
+
+I've got some uniform
+freestream. Once I've done that
+
+I can calculate the difference
+in tangential velocity at the
+
+trailing edge and of course this
+is going to be non 0 because we
+
+haven't at this point added any
+circulation to the problem.
+
+So why then do is I then
+calculate the source strength
+
+distribution due to the fact
+that I've got unit circulation
+
+embedded within the aerofoil?
+
+What I then do is I then
+calculate the difference
+
+in tangential velocity at
+the trailing edge due to
+
+this unit circulation.
+
+What I can do is I can then
+multiply this by K and add that
+
+to the difference in tangential
+velocity at the trailing edge
+
+due to the uniform free stream.
+And once I do that I can enforce
+
+the Kutta condition and I can
+find the pressure distribution
+
+around my airfoil and I can say
+that my lift coefficient CL is
+
+going to be 2 * K. OK, so this
+is the process for calculating
+
+the pressure distribution round
+or airfoil using our surface or
+
+channels? Now there are some.
+
+Additional notes for you to
+read. I'll pick out just simply
+
+the two most important things
+here. Number one is this surface
+
+source method is only really
+applicable to 2 dimensional.
+
+Aerofoils, can anyone think
+why isn't really applicable
+
+to 3 dimensional bodies?
+
+OK, so we see for a 3
+dimensional wing we can see that
+
+a 3 dimensional wing produces
+some trailing circulation
+
+downstream of the wing.
+
+And this trailing
+circulation or vorticity
+
+will affect the
+distribution of lift on the
+
+wing itself. Now what we're
+going to do in the final
+
+part of the course?
+
+In the file. So part of the
+courses were going to come up
+
+with a very elegant solution
+method to try and model the
+
+trailing circulation in a
+wing, but due to the fact that
+
+there is trailing circulation
+in the wing, we need to model
+
+this in order to get an
+accurate lift distribution for
+
+three dimensional body and so
+this surface source method is
+
+really only applicable to 2
+dimensional bodies.
+
+And then finally.
+
+Point, which I'm going to make
+here. If I told you to go away
+
+and calculate the lift on a
+particular wing at say 6 degrees
+
+of incidents, you could go away
+and you could come back and you
+
+could give me the lift
+distribution and I would say
+
+that's very interesting. But
+what about 7 degrees or 8
+
+degrees or 9 degrees? And then
+you'd have to go away and you'd
+
+have to completely reformulate
+your problem and you have to
+
+calculate new sources and it
+would get very very very
+
+tedious. So what we can do is we
+can be a bit smarter about
+
+things. And a bit more efficient
+and we can exploit the fact that
+
+we're solving linear equations
+and that means that we can
+
+essentially superpose solutions.
+
+And So what we can do is we can.
+
+Effectively. Go away and
+solve for a uniform
+
+freestream at zero degrees.
+
+We can go away and solve
+a uniform flow where the
+
+incidence is 90 degrees.
+
+And we can solve for the flow
+with the unit circulation and
+
+what I can do is I can then
+
+superpose. I'm a combination of
+my solution for zero degrees and
+
+90 degrees for any incidents
+that I say wanted. So for
+
+example, let's say I wanted to
+have an instance of eight
+
+degrees. I would go away and I
+would take the difference at the
+
+trailing edge in the tangential
+velocity evaluated for free
+
+stream velocity. Internet zero
+degrees and I'd multiply by Cos
+
+Alpha. So in this case cause 8
+
+degrees. And I would add to
+
+that. The difference in
+tangential velocity at the
+
+trailing edge due to my uniform
+freestream at an angle of 90
+
+degrees. And I multiply that
+by sign out there, or sign 8
+
+degrees and so that way if I
+solve for the flow at zero
+
+degrees and 90 degrees, I can
+then use this.
+
+An linear superposition to find
+out what my pressure
+
+distribution is going to be for
+any incidents 0123456789 etc
+
+degrees without having to go
+away and solve the problem
+
+again. So what we're going to do
+now is we're going to do an
+
+example to reinforce the
+learning on this particular
+
+subject for panel codes.
+
+And say today that we're
+going to look at.
+
+An exam question from I forget
+which year it was.
+
+And the question looks
+like this.
+
+OK, so the flow around a
+cambered airfoil section for a
+
+small unmanned aerial vehicle.
+
+UAV is simulated using a surface
+source panel code.
+
+The airfoil section is
+discretized, such the
+
+elements an N + 1 are those
+located either side of the
+
+training edge as
+illustrated in figure one.
+
+So here's panel an an
+here's panel N + 1.
+
+Having run the code, you see
+the following tangential
+
+velocities at the control
+points of elements an an, N +
+
+1. And here we got the
+tangential velocities for panel
+
+N and panel N + 1 and we've got
+it for a uniform free stream
+
+with Alpha is equal to 0
+degrees. So essentially free
+
+stream like this.
+
+I've got a unit freestream.
+Velocity of Alpha is equal to 90
+
+degrees, essentially a
+freestream velocity like this.
+
+And I've got a solution where
+I've got unit circulation, so I
+
+put a point vortex in the middle
+
+of. The airfoil and I calculate
+the sources and therefore
+
+tangential velocities
+
+accordingly. And so here are the
+different values that we've got.
+
+Say the question one very
+briefly explain the principle
+
+behind the use of a surface
+source panel code and the
+
+assumptions underpin the
+method and then two calculate
+
+the Air Force lift coefficient
+for an incidence of Alpha is
+
+equal to 8 degrees.
+
+OK, now these questions are
+carefully worded so.
+
+The first thing we see is we
+see that it's a cambered
+
+aerofoil, and the question
+what does cambered aerofoil
+
+mean?
+
+In the context of
+producing lift, what does
+
+a camera for mean?
+
+At zero angle of attack, you
+produce lift exactly. So if I
+
+look at the output of my panel
+code at zero degrees, I can see
+
+that I've got a ton generosity
+of positive 1.2. So remember
+
+positive 1.2 because we use our
+clockwise sign convention means
+
+I've got a lot of 1.2 in that
+direction, but I've got minus
+
+1.4 on the underside. Now again
+the positive clockwise direction
+
+means that that is positive, so
+minus 1.4 means 1.4 in that
+
+direction, so we can see that
+there's a tangential velocity.
+
+Difference at the trailing edge
+at zero degrees.
+
+Say that is consistent with the
+question telling me that it's a
+
+cambered airfoil. Because I'm
+producing lift at zero degrees.
+
+What does small unmanned aerial
+vehicle tell us?
+
+OK, what's the clue that we're
+giving with that sentence?
+
+Velocity is quite SMS, so yeah,
+so maybe assumption you over you
+
+Infinity equals one? Is it up
+where that one comes from? No,
+
+so the this actually is more
+relevant to the second part of
+
+the question. It means that the
+Reynolds number is low.
+
+So the Reynolds number being
+
+low. Is relevant to this second
+part of the question where we
+
+talk about boundary layers, so
+we might expect it to be a
+
+lamina boundary layer rather
+than a turbulent boundary layer.
+
+So an Phillip, an ice warrior?
+We're only considering
+
+incompressible flow in this part
+of the course, so all of my
+
+questions are going to be
+relevant to incompressible flow.
+
+The important thing there is
+that the Reynolds number is
+
+going to be low, so if we.
+
+Talk about boundary layers. We
+expect them to be lamina.
+
+OK, so part one who can
+tell me what the principle
+
+behind the surface source
+panel code and assumptions
+
+underpin the method are.
+
+Do you have the print? Do use
+the principle of linear
+
+superposition. Yeah, OK, that's
+a good one definitely.
+
+What about assumptions I've made
+in order to?
+
+Simplify my governing equations.
+
+So an equation I can use
+a panel code.
+
+Call invested flow and the flow
+is tangential to the surface. OK
+
+invested flow and I've got the
+linearized boundary condition.
+
+Yep, very good. Well, other
+assumptions that we make in
+
+order to go from Rans
+equation to Laplace equation.
+
+Irritational, Yep,
+that's very good.
+
+So invested irritational.
+
+2 dimensional, yeah very good.
+
+Small perturbations is the other
+
+major one. Study absolutely
+study is correct, but the
+
+other one is small
+perturbations. So remember
+
+we said that the wing itself
+must be reasonably thin,
+
+such that the perturbations
+to the velocity are small.
+
+OK, very good.
+
+Now let's do question two, which
+should hopefully reinforce the
+
+learning that we've just done as
+far as the operation of a panel
+
+code is concerned. So we asked
+now to calculate the Air Force
+
+lift coefficient for an angle of
+Alpha is equal to 8 degrees.
+
+OK, so the first thing is
+we've got.
+
+Here we go.
+
+We've got this covered wing.
+
+Alpha is equal to 0 degrees.
+
+And we see from the readout that
+I've got a tangential velocity
+
+of. 1.2 and minus 1.4.
+
+So I basically got up.
+
+One point save here and
+minus 1.4 means I've
+
+got one point for that.
+
+Then we've also got the same
+camera aerofoil at 90 degrees.
+
+And we can see that I've got
+minus 9.3 and minus 9.6. So
+
+again, if we're thinking in
+terms of clockwise direction so
+
+clockwise positive, that means
+I've got. I've lost here of 9.3.
+
+And I've got.
+
+9.6 her.
+
+And then finally I've got.
+
+My case with unit circulation.
+
+And why I've got 3 and 2.8?
+
+I've got a 3.0 and because
+
+of the. Clockwise positive
+convention, I've got 2.8.
+
+OK, so to enforce the Carter
+condition, we've got a
+
+difference in tangential blasty
+zero degrees. I've got a
+
+difference in time.
+
+Lost in 90 degrees so I can
+effectively superpose these
+
+two solutions in sort of
+linear combinations to get
+
+Alpha is equal to 8 degrees,
+which is what the question is
+
+asking for, and then I can add
+K times the difference in
+
+terms of lost due to the unit
+circulation, and I can that we
+
+use that to enforce the
+Constitution. So essentially K
+
+times the difference in
+tangent with rusty at the
+
+training edge due to the
+circulation.
+
+Plus Delta Q at the trailing
+
+edge. Is equal to 0.
+
+Oh, I make is made a very good
+point. There were saying
+
+constant M for panel counters
+assumption? Yes, absolutely that
+
+is indeed correct. This is the
+nature of the fact that because
+
+we're solving on a computer, we
+
+have to discretize. So if you
+put that in your answer, I'd be
+
+very pleased. Thank you.
+
+OK, So what we need to do is we
+need to calculate these various
+
+tangential velocity differences
+at the trailing edge, so that's
+
+not to see what Delta Q training
+
+edge is an. Alpha is
+equal to 0 degrees.
+
+Obviously I've got
+1.2 -- 1.4 people.
+
+1.2 + -- 1.4.
+
+Is it take minus 9.2?
+
+Now let's look at the
+
+fundamental difference. Adjacent
+Alpha is equal to 90 degrees.
+
+So here I've got minus 9.3 --
+
+9.6. I'm sorry that's right.
+
+Yes sex.
+
+I think it was 18.9.
+
+With our assumption being
+FF contains a small
+
+perturbation, is
+something very good
+
+question now so.
+
+The the this is that question,
+so the way that I'm suggesting
+
+that we calculate this is 1
+primarily for efficiency.
+
+So rather than for example, we
+need to go away and we need to
+
+solve this problem for Alpha is
+equal to 1234567 degrees etc.
+
+It's not very efficient to go
+away and do that for multiple
+
+different angles. What we're
+doing is we're instead an
+
+assuming that Alpha is equal to
+90 degrees, and we're doing some
+
+linear combination of Alpha is
+equal to 0. Now free equal to
+
+90. But as you say, our small
+perturbation approximation is
+
+not very good for Alpha is equal
+
+to 90 degrees. But because
+we're using sign of this, it
+
+becomes quite small, and so
+that's why we can tolerate
+
+this relative inaccuracy.
+
+Get will show that in a second.
+
+So finally I've got Delta Q.
+
+Training age due to the
+circulation.
+
+I've got 3 and 2.8.
+
+So I've got 3.0 + 2.8 is
+equal to 5.8.
+
+So rearranging my expression
+here, I can say that K is equal
+
+to minus Delta Q.
+
+Training and due to the
+various incidents.
+
+I have a Delta Q training age.
+
+Due to the circulation comma.
+
+So I can say that's
+getting minus.
+
+Delta QCE of North
+degrees cause Alpha.
+
+Plus Delta Q.
+
+Training edge of 90 degrees
+sign out there.
+
+I haven't deltacare training
+edge because of gamma, so to go
+
+back to your point.
+
+I'm here, we expect our small
+perturbation approximation to be
+
+quite good. Because when Alpha
+is equal to 0 degrees, we can
+
+see we only get relatively small
+perturbations to my velocity.
+
+And of course, if I'm only going
+to be considering smallish
+
+angles, Alpha. Anne and of
+course we have to consider any
+
+small angles because don't
+forget by virtue of the fact
+
+that we're an. Considering only
+an inviscid flow, that means we
+
+can't make predictions about
+things like separation and so.
+
+Of course, my inviscid
+prediction Alpha is equal to 90
+
+degrees is going to look very,
+very long way different from
+
+what would really happen, so of
+course the inviscid flow I would
+
+have a flow that add hidden. The
+streamline did something like
+
+this. But of course, in reality,
+if I put a wing at 90 degrees in
+
+a wind tunnel, the flow would
+separate here and it would
+
+separate here. Great, so this is
+a hopeless prediction of real
+
+life in any case, and so really
+because of the fact that we're
+
+making only invested
+calculations, we're only going
+
+to make calculations for small
+angles Alpha. So the question
+
+asks about Alpha is equal to 8
+degrees, and so of course sign
+
+of 8 degrees means that this
+term here becomes small, and so
+
+the relatively inaccuracy on
+this approximation is watered
+
+down by virtue of the fact that
+sign out for a small.
+
+OK, so this is again I need to
+stress this year. I can't stress
+
+it enough times what we're doing
+here is we're doing an
+
+approximation to real Life OK,
+and the reason that we're doing
+
+this approximation is it's much
+cheaper and simpler to solve for
+
+these types of flows.
+
+And we can afford an
+approximation, because as I
+
+say, we're only consider
+small angles Alpha.
+
+So if I now plug the
+numbers in, I get an.
+
+Excuse me I got your point to
+cause 8 degrees.
+
+Plus 18. White noise sign
+8 degrees.
+
+I have a 5.8.
+
+Which is equal to nought. .4877.
+
+Now what we want to do is
+raster, calculate the lift
+
+coefficient.
+
+OK, so my left is essentially
+magnatune row you Infinity
+
+times. The circulation of gamma.
+
+And I know that I've said that
+
+gamma. Is equal to K
+times you Infinity C.
+
+K unit circulation means
+gamma on you and CC is
+
+equal to 1 and I've got K
+lots of this circulation.
+
+And so therefore I can say that
+
+my lift. Is equal to write
+you Infinity squared Casey.
+
+And therefore my lift
+
+coefficient CL. Is equal to my
+lift, which is right here.
+
+Infinity squared KC.
+
+Over a half Ray in infancy,
+
+squared C. Which is equal to 2K.
+
+Which is equal to nought .98.
+
+Now a pet peeve of mine, Ann.
+
+You can see that the output of
+the panel code in the question
+
+is given to two significant
+
+figures. OK, so the answer that
+we give we can't really justify
+
+anymore than two significant
+figures. If in the exam you
+
+were to write 75 significant
+figures, I would definitely
+
+penalize you. OK, it would make
+no sense to have more
+
+significant figures in our
+answer than the data that we're
+
+using in order to calculate the
+answer.
+
+OK, so this is a nice example of
+how we can essentially calculate
+
+for the lift coefficient by.
+
+Enforcing the color condition
+due to the fact that I've got
+
+unit circulation and due to the
+fact that I've got a free stream
+
+velocity at some angle Alpha.
+
+OK.
+
+So an. That concludes the first
+portion of the lectures on
+
+equations of motion and solution
+methods, so let's take a 7
+
+minute break. Or we can convene
+at 5 past 10 and what we'll do
+
+is we'll go through an tutorial
+
+sheet one. Thank you.
+
+Can I ask a question? Yeah, of
+course. Please do I just wait?
+
+Why do we? Is it just that it
+comes out to be a nice answer
+
+that we let the the circulation
+equal you Infinity? See um, like
+
+for the. Did they saw a unit
+
+case but? So it's not exactly
+units it. Well, it is because
+
+when we you know in in I'm sure
+by now that you're in the third
+
+year. You've realized that
+aeronautical engineers only deal
+
+in non dimensional quantities.
+
+So circulation circulation has
+essentially a dimension of
+
+velocity times length.
+
+Make a circulation is defined as
+the closed line integral of udl.
+
+And so if I was to non
+dimensionalize the circulation,
+
+I would need to non
+dimensionalize by the relevant
+
+velocity scale and the relevant
+length scale. Now what is the
+
+relevant velocity scale? The
+relevant velocity scale is you
+
+Infinity? What's the relevant
+link scale? The relevant link
+
+scale is the cord of the FOC.
+
+And say, my nondimensional unit
+circulation is gamoran you
+
+Infinity. C is equal to 1.
+
+Right, OK?
+
+So every time we do a computer
+simulation, remember computer
+
+doesn't know any difference
+between meters, Kelvin,
+
+kilograms. Computer only deals
+in dimensional quantities. The
+
+only thing that computer knows
+about his numbers.
+
+So every time we run a
+computer simulation of
+
+anything, it's always
+dimensionless.
+
+Uh, huh, yeah.
+
+And so obviously like I said,
+the most obvious length and
+
+velocity scale to use are you
+Infinity and see.
+
+Yeah OK, thanks. Anne Anne Anne,
+I I guess 'cause you know, we
+
+just went out just skip over it.
+You just get get the ants out of
+
+that one. The exact same way as
+the other ones. Uh, except this
+
+time instead of uh?
+
+A the velocity of any of the
+panels being, uh, you know you
+
+Infinity cars or the Alpha minus
+theater P we we do, uh.
+
+Do a vortex we sub in basically,
+uh, yeah exactly it's so if I
+
+have if I have a unit vortex
+like this I expect to induce
+
+some bloody field which looks
+something like this, right?
+
+Yeah, so so. So if I have a
+vortex it's just going to
+
+produce velocity that goes round
+and round in circles. So at each
+
+point on the airfoil I might
+expect to have lost it back to
+
+that. Looks something like this.
+
+Yeah. OK.
+
+And so, yeah, that's that's
+essentially what we're going
+
+to do. And so at this
+particular point, we might
+
+induce a velocity that looks
+like that, for example. And
+
+so I resolved that into a
+tangential component, Anna
+
+normal component.
+
+An important thing is that at
+these two panels, either side
+
+of the trailing edge, I want
+to see what is the difference
+
+in tangential velocity.
+
+Yeah.
+
+Now.
+
+But that's that's the difference
+
+after. I know that you don't
+have to apply any.
+
+Do you still apply the boundary
+condition in this case or just
+
+ignore it? No, no. So yeah, I'm
+literally just calculating the
+
+velocity induced by.
+
+And of course I need to apply.
+Of course I need to apply the
+
+linearized boundary condition
+by just calculating velocity
+
+induced by this guy.
+
+OK, yeah yeah, OK, thank you.
+
+That's why it's so important
+that when we discretize or an
+
+airfoil section, we must have a
+point at the trailing edge,
+
+because it's vital that we have
+one panel either side of the
+
+trailing edge so that we can
+enforce the cost condition.
+
+Yeah.
+
+OK, I'm at the end of this
+tutorial session. I'll upload
+
+solutions to all of the
+questions on the tutorial sheets
+
+and we don't have time off to go
+through fully worked solutions
+
+to all of the questions in the
+tutorial session right now. What
+
+I'm going to do is I'm going to
+pick up four of these questions.
+
+Which I think are particularly
+interesting slash important, so
+
+let's go through Question 3.
+
+4-5 and eight.
+
+OK, now if you have additional
+questions like so, I'll upload
+
+the solutions to Blackboard
+immediately after we finish
+
+today. And if you have any
+further questions and also feel
+
+free to either post in the
+Blackboard Forum or organizer
+
+teams, call with me or whatever
+it might be that you need to do.
+
+OK, so question three. We've got
+an incompressible, inviscid
+
+fluid is bounded by a surface
+shown in the sketch over leaf
+
+far upstream from the clinical
+hump. The fluid flows in uniform
+
+motion parallel to the surface.
+Find the pressure distribution
+
+on the plane surface in the
+vicinity of the hump according
+
+to potential flow theory.
+
+So here's the problem. We've
+got a hump which looks
+
+something like this. We want
+to find the pressure
+
+distribution along this
+surface here, which is
+

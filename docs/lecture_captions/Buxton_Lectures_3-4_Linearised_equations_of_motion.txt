@@ -1,0 +1,2734 @@
+OK, good morning everybody Ann.
+Today we're going to be
+
+covering linearisation of the
+governing equations and we're
+
+going to be looking at putting
+in place strategies for solving
+
+the equations numerically so
+that we can solve for a general
+
+wing or airfoil geometry.
+
+So let me just share my screen.
+
+And I will wake up.
+
+What we did in the last lecture.
+
+So reminder that what we did in
+the last lecture is.
+
+Wow, wait.
+
+We looked at the governing
+equations for fluid motion,
+
+which are the navier Stokes
+
+equations. We noted that this
+equation is both nonlinear
+
+because we've got this nonlinear
+
+convective term. As well as
+nonlocal because of course we've
+
+got this influence of the
+pressure gradients in the
+
+momentum equation. And so due to
+this nonlinearity and
+
+nonlocality, the navier Stokes
+equations are extremely
+
+difficult to solve numerically.
+
+And so that motivates
+simplification of the
+
+governing equations.
+
+And in particular, we went from
+looking at the Navier Stokes
+
+equation, which gives us the
+instantaneous evolution of the
+
+momentum of the flow. So this of
+course will be unsteady because
+
+of course we've got this
+unsteady term and we looked at
+
+how we can derive an equation
+which governs only the mean
+
+flow. OK, so this doesn't govern
+the instantaneous fluctuations
+
+which might be caused by
+turbulence or perturbations, or
+
+any other unsteady effects like
+
+that. Instead, we derived an
+equation which governs the mean
+
+flow only, and this was known as
+the rans equation, or the
+
+Reynolds average navier Stokes
+
+equation. And this equation
+involves terms like small new
+
+squared bar and small UV bar
+which involves correlations
+
+between velocity fluctuations.
+
+Now what do I mean by velocity
+
+fluctuations? Well, we showed
+that the Reynolds decomposition
+
+is where I can take the total
+
+velocity. So in a particular
+flow, this is in a a shear
+
+layer. And you can see if I take
+a snapshot of the flow field at
+
+some time instant T, then I can
+see that my total velocity can
+
+be decomposed into a mean
+velocity and this mean velocity
+
+doesn't evolve with time. OK, so
+this is just a spatial function
+
+U of X.
+
+Plus of course, a fluctuation.
+
+Which is this small you and this
+is a function of both space and
+
+time. And if I add these two
+together, I recover the original
+
+total velocity field and so the
+Reynolds decomposition is simply
+
+making this decomposition of the
+velocity into a mean and a
+
+fluctuation an from the
+definition of the mean flow.
+
+Then the mean of the
+fluctuations must be 0.
+
+However, what we don't know is
+if I have a fluctuation in you
+
+then you components of loste and
+a fluctuation in V, the V
+
+component of loste, then of
+course these could be correlated
+
+anti correlated or there could
+be no correlation at all. And in
+
+fact in general there is usually
+a correlation, whether that's a
+
+positive correlation or a
+negative anti correlation
+
+between velocity fluctuations.
+
+And so we finally finished off
+with an example of what we
+
+described as a statistically 2
+
+dimensional flow. Now, at any
+moment in time at any particular
+
+time instance, if I have a
+turbulent flow, then of course
+
+I'm going to have something
+which is 3 dimensional and
+
+unsteady. But if I take the time
+average of a particular type of
+
+flow, so the example that we
+looked at in the last lecture is
+
+a channel flow where I've got a
+very very high aspect ratio
+
+channel. So I've got a top wall
+bottom wall and I've got two
+
+side walls. If I limit myself to
+considering only a central
+
+region of the channel, so
+somewhere in here, then
+
+essentially I can treat this as
+a statistically 2 dimensional
+
+flow because symmetry of the
+problem means there can be no
+
+mean flow from the left to right
+direction, because of course
+
+this is a symmetrical flow and
+therefore if there was a mean
+
+flow to the left or the right,
+that would immediately be
+
+counterbalanced by the need to
+
+preserve symmetry. And
+similarly, I can say that so
+
+long as I'm not under the
+influence of these side wall
+
+boundary layers. So if I'm in
+the central region of the
+
+channel, then my turbulent
+statistics will not vary
+
+according to the spatial
+position in the spanwise zed
+
+direction. So an example I gave
+you that is, let's imagine I'm
+
+rolling a dice by roll the dice
+at this end of the table, I
+
+would expect there to be a 1/6
+probability of rolling six
+
+equally. If I moved in the
+spanwise direction and I roll
+
+the dice at this point at the
+table, I would still expect
+
+there to be a 1/6 probability of
+rolling A6. So essentially the
+
+statistics don't vary in this
+spanwise direction. They will
+
+do, of course, if we are too
+close to the edge, because
+
+that's where the sidewall
+boundary layers will have an
+
+influence. And so as far as
+aircraft aerodynamics is
+
+concerned, when we are
+considering a wing, we might
+
+expect to see a statistically 2
+dimensional flow in the central
+
+portion of the wing. But of
+course at the root of the wing,
+
+there's going to be an influence
+from the fuselage boundary layer
+
+and at the tip of the wing
+there's going to be an influence
+
+due to things like tip vortices
+and secondary flows that we see
+
+close to the tip of a wing.
+
+So.
+
+Does the random temperature
+fluctuation tactically
+
+symmetric two is a question
+I've got so I could use
+
+explain what you mean by that,
+sorry.
+
+Um, so sort of because the
+entire flow is supposed to be
+
+symmetric on that. See access
+right? Does that mean the like
+
+the random fluctuation in terms
+the one that's supposed to
+
+represent her balance do or
+don't do those have to be
+
+symmetric too? Right? OK, so
+good question. So in the
+
+spanwise direction. So in the Z
+direction we would expect there
+
+to be no dependence on this said
+direction, and therefore of
+
+course if I took a strip here.
+
+It would be identical to a strip
+here, and so the statistics
+
+would be symmetric in that
+
+regard. In the Y direction, of
+course we would expect there to
+
+be symmetry too. So if I was.
+
+A particular distance away from
+the bottom wall, I would expect
+
+the statistics to be similar to
+being exactly the same distance
+
+away from the top wall. However,
+instantaneously there is no
+
+requirement for the velocity
+fluctuations, let's say 1
+
+millimeter above the bottom wall
+to be identical to the
+
+fluctuation 1 millimeter below
+the top wall.
+
+However, if I averaged over a
+sufficiently long period of
+
+time, they would be symmetric.
+
+That answer the question.
+
+Yep, so they're just symmetric
+on average on. Yeah, exactly.
+
+This is purely from a
+statistical perspective, so
+
+throughout this course we're
+never going to be trying to
+
+deal with anything that's
+that's unsteady. We're only
+
+going to be dealing with
+steady phenomena, which means
+
+we're only going to be dealing
+with turbulence statistics.
+
+We're never going to be
+dealing with instantaneous
+
+fluctuations.
+
+Yeah.
+
+OK, so in a statistically 2
+dimensional flow we have 1234
+
+independent correlations between
+velocity fluctuations. So we've
+
+got you squared bar, the squared
+bar and W squared bar, which are
+
+the normal stresses. And then
+we've got shear stresses, UV
+
+bar, which are a correlation.
+Usually an anti correlation
+
+between EU components of last
+
+E&V. Fluctuating component to
+blasty and so in a turbulent
+
+flow these correlations between
+the fluctuating velocity
+
+components when we multiply it
+by the density relate to a
+
+momentum flux. A statistically
+on average if you like turbulent
+
+momentum flux. And of course
+amentum fluxes stress. So in a
+
+turbulent flow we have these
+additional stresses and these
+
+stresses are known as Reynolds
+
+stresses. And say when we come
+to solve the Rams equation.
+
+Using CFD packages like Star CCM
+or fluent, for example.
+
+We need to solve for these
+Reynolds stresses, and in fact
+
+an as I said in the last
+lecture, we can't solve for
+
+those analytically. This is
+what's known as the closure
+
+problem of turbulence. So
+instead what we do is we choose
+
+to model these Reynolds
+stresses, and so by modeling
+
+these Reynolds stresses were
+therefore able to solve this. An
+
+equation for the mean flow, and
+so we can produce simulations on
+
+things like aircraft and cars
+etc etc etc. Now, if any of you
+
+have. Never run star CCM or
+fluent. Maybe you have. You'll
+
+know that even though this is a
+significant simplification on
+
+the Navier Stokes equations, it
+still requires a reasonable
+
+amount of computational resource
+in order to simulate a
+
+particular flow. So in the
+design stage, when we're
+
+designing a wing on an aircraft,
+for example, we don't really.
+
+We want to be solving rans for
+making incremental design
+
+changes, so we'd like to find an
+even more efficient and fast way
+
+of trying to solve.
+
+A decent approximation should we
+say for the governing equations,
+
+so that's what we're going to be
+covering in today's lectures.
+
+So what we're going to do is
+we're going to make some
+
+additional assumptions. So we're
+going to make an additional
+
+assumption that the flow is
+going to be inviscid.
+
+And so invested means that
+the viscosity knew is going
+
+to go to 0.
+
+And so if the viscosity goes to
+0, then we can of course neglect
+
+this diffusion term. At the
+end of the Reynolds average
+
+navier Stokes equations.
+
+And we're also going to make an
+assumption that the flow is
+
+irrotational. Now irritational
+means that the vorticity vector
+
+is 0 and the origin of turbulent
+fluctuations is fluctuating
+
+vorticity. And so, of course, if
+there's no vorticity there's no
+
+fluctuating vorticity. Which
+means that the Reynolds stresses
+
+will also disappear, and so in
+under the assumption of an
+
+inviscid flow and an
+irrotational flow, we can
+
+further simplify the Reynolds
+average navier Stokes equation
+
+to this more simple looking
+
+equation here. OK.
+
+Now we're going to make
+additional assumptions on
+
+top of that.
+
+We're going to make an
+assumption of small
+
+perturbations. OK, now in order
+to derive the final form of the
+
+equations that we're going to
+solve, which are linear
+
+equations, we're going to
+essentially derive Laplace's
+
+equations. We're going to have
+to very, very briefly suspend
+
+the assumption of incompressible
+flow, so in my part of the
+
+course, 98% of the course
+considers incompressible flow,
+
+but in order to manipulate these
+equations temporarily, we're
+
+going to go back to considering
+
+compressible flow. So just for
+the next 5 or 10 minutes, we're
+
+going to be considering
+
+compressible flow. Now what
+we're going to do is we're going
+
+to consider 2 dimensional
+inviscid compressible flow, and
+
+we're going to further limit
+ourselves to small
+
+perturbations. And So what do I
+mean by that? I mean, we're
+
+going to consider a baseflow.
+
+And the base flow is going to
+be a very simple uniform flow
+
+of U is equal to U Infinity.
+So this would be the flight
+
+speed of this particular wing.
+
+And. I then have a velocity
+
+field. In which the velocity is
+basically equal to you Infinity.
+
+Plus a small perturbation, so
+I'm going to have small
+
+perturbations in EU direction,
+so I can say that my you
+
+component of velocity is equal
+to you Infinity plus some small
+
+perturbation you tilled and I
+have a small perturbation in the
+
+V direction such that my V
+components of loss T is given by
+
+V till now. What has induced
+these perturbations? The
+
+perturbations are induced by the
+fact that I've put some sort of
+
+wing into my uniform flow.
+
+So now rather than having a
+constant velocity in this
+
+domain. I have a variable
+velocity in the domain.
+
+Where my you tailed is a
+perturbation induced by the
+
+presence of the wingan myvi
+tailed is a perturbation induced
+
+by the presence of the wing. So
+as you can imagine from first
+
+and second year aerodynamics the
+way that our wing works
+
+essentially is that we have a
+higher velocity on the top
+
+surface of the wing than we do
+on the bottom surface of the
+
+wing. So you can imagine that my
+utils will be, let's say a small
+
+positive number on the top
+surface of the wing and you
+
+tilled might be. Either a
+smaller positive number or a
+
+slightly negative number on the
+bottom surface of the wing.
+
+Clearly, at the stagnation point
+here I might have a positive
+
+tilt on the top portion of the
+wing because I'm deflecting the
+
+streamlines vertically upwards,
+and I might have a negative
+
+detailed on the bottom side of
+the airfoil. Because of course
+
+we can see that the streamlines
+are deflecting slightly
+
+downwards. So essentially the
+velocity field here is a
+
+constant velocity you Infinity
+plus small perturbations. You
+
+Tilden V tailed, which are of
+course responsible for the lift
+
+that this wing is producing, so
+the contours you can see here
+
+are. Pressure coefficient, CP.
+
+What we're going to show is
+we're going to show that under
+
+the assumption of two
+dimensional invested,
+
+irrotational flow, we can
+further simplify the Rans
+
+equations to this.
+
+And if we then go back from
+compressible flow to
+
+incompressible flow, of course
+we've got the limit of marked
+
+number. Squared tends to 0.
+
+So I can essentially.
+
+Get rid of this bracket here
+because this becomes one and I
+
+can replace my velocity
+perturbations with a potential
+
+and we eventually recover
+
+Laplace's equation. So
+essentially I've got Del squared
+
+Phi is equal to 0, where Phi is
+a velocity potential.
+
+And So what we've done is
+we've gone from the Navier
+
+Stokes equations. We've
+simplified that by considering
+
+only the time average to go to
+the Rans equation, and then we
+
+further simplified the Rans
+equations to produce the
+
+Laplace's equation and the
+nice thing about Laplace's
+
+equation, of course, is it's a
+linear partial differential
+
+equation.
+
+So we've gone from this beast,
+which is a nonlinear nonlocal
+
+partial differential equation,
+and they literally build
+
+supercomputers because of the
+existence of this equation.
+
+To a linear partial
+differential equation. And
+
+this is something that you
+can solve on your laptop at
+
+home.
+
+And the reason that we want to
+exploit the fact that we've
+
+simplified this to a linear
+partial differential equation is
+
+because of course linearity
+means that differentiation can
+
+commute. So essentially I can
+differentiate a sum or I can
+
+some some derivatives, which
+means that I can split the
+
+influence in my small velocity
+perturbations to an influence
+
+due to thickness. So for
+example, the thickness profile
+
+of the airfoil.
+
+Alpha is the incidents, so of
+course I can have my aerofoil at
+
+different angles of incidence,
+and C can be camber, so I might
+
+have a particular camber line on
+
+my airfoil. So I can write a
+velocity potential for
+
+thickness, incidents and camber.
+Once I can solve for all three
+
+of those, if I have a particular
+wing which has some thickness
+
+profile, some incidents in some
+camber profile, I can simply add
+
+those three effects up together
+in order to get the velocity
+
+perturbation and hence pressure
+coefficient for the wing.
+
+And as I say, we can run
+this on the desktop.
+
+Can I explain expressions
+like 33 because one is
+
+like 35. Let me go back.
+
+So this expression here you're
+talking about how do we go from
+
+here to? This guy.
+
+That's exactly what we're
+going to do now, so thank you
+
+for asking the question.
+You've jumped the gun.
+
+We're going to do that. On
+the visualizer.
+
+Actually, let me see
+that, sorry.
+
+OK, so a reminder that very,
+very briefly, we're going to be
+
+considering compressible flow.
+
+So let me just highlight this.
+
+And we're also considering a.
+
+2 dimensional and inviscid
+flow as well.
+
+What's a perturbation potential
+is the question so a
+
+perturbation is a very small
+change to my base flow, so if I
+
+have a base flow of you is equal
+to you Infinity and I have a
+
+wind tunnel for example, then I
+have a uniform flow of new
+
+Infinity everywhere. If I then
+put an aerofoil section into the
+
+wind tunnel, my velocity field
+changes OK. The presence of the
+
+aerofoil fundamentally changes
+the velocity field, so rather
+
+than you being equal to you
+Infinity everywhere, I have a
+
+new velocity field in which
+locally I have a small change to
+
+my new component of velocity, so
+I can say that you is equal to
+
+you Infinity, plus you tilled
+where you tailed is a
+
+perturbation and I also have a
+small change in my vertical
+
+components. Musty so I can say
+that V is equal to V tailed.
+
+Now I can write a velocity
+potential for my perturbation,
+
+so you're fully covered velocity
+potential in second year
+
+aerodynamics, and so I can write
+potential for my utility, my
+
+details, and that's what we're
+going to be doing now.
+
+OK, so as I say in fluid
+mechanics all we have are
+
+rarely do is we can conserve
+mass, momentum and energy. So
+
+let's look at mass
+conservation. For a
+
+compressible flow. Excuse me,
+we've got divergent sevro U.
+
+I've also got my momentum
+equation and you can see that
+
+I've neglected the Reynolds
+stress terms and I've also
+
+neglected the diffusion term
+because I've made the
+
+assumption that it's inviscid
+and two dimensional.
+
+So what I'm going to
+do is, I'm going to.
+
+Combine my equation for mass
+conservation with my equation
+
+for momentum conservation.
+
+And on blackboard.
+
+You'll see that I've uploaded
+something called lecture three
+
+additional notes. And
+essentially it goes through the
+
+steps of what I do in order to
+combine the mass and momentum
+
+equations. I'm not going to go
+through it in today's lecture,
+
+but essentially. We don't we.
+
+Take the expression for dear
+Hodiak Sandero DY.
+
+We take these expressions from
+the momentum equation.
+
+And plug it back into the mass
+
+equation. And then when we
+
+simplify it. We eventually
+end up with this expression
+
+here, OK?
+
+Now I can combine the.
+
+Essentially, the combined mass
+and momentum equation with
+
+conservation of energy.
+
+And this is what I do.
+
+In the next stage
+of these notes so.
+
+Here is the combination of the
+energy equation and the combined
+
+mass and then some equation. So
+I've got this expression here
+
+and then I do exactly what I
+just said in my answer to wings
+
+question. I break my velocity up
+into a base flow, which is you
+
+Infinity which is the freestream
+velocity plus some perturbation
+
+you tilled and I say that my
+vertical component is lost in V
+
+is equal to some small
+perturbation V tailed.
+
+Such that I can then input an.
+
+My.
+
+You plus you tell Dan V. Tailed
+into my combined equation and
+
+eventually I end up with this
+expression here. So I've got 1
+
+minus Infinity Squared's partial
+du tilde X plus partial DV.
+
+Tilde Y is equal to this very
+messy looking expression on the
+
+right hand side. Now, as I say,
+I'm not going to go through this
+
+in detail with you in today's
+lecture, and this is something
+
+that you can work at in your own
+time. But what we do is we make
+
+the assumption that my
+perturbations are small.
+
+OK, so we effectively only going
+to consider slender wings where.
+
+Fly.
+
+Perturbation to the base flow.
+
+You tilt is small in comparison
+to Infinity and of course my
+
+perturbation in the direction V
+tilde is also small.
+
+So if I have small perturbations
+then let me look at the various
+
+terms on the right hand side. So
+in this first term I've got
+
+something like you tilled
+multiplied by DU tilde X. I've
+
+got you tilled squared
+multiplied by D utility X and
+
+I've got V tail squared
+multiplied by du tilde X.
+
+So whenever we're linearizing
+something, if we make the
+
+assumption that a quantity is
+small, then that means that a
+
+small quantity multiplied by
+another small quantity becomes
+
+2nd order small, and so if it's
+2nd order small we can neglect
+
+it as being approximately equal
+
+to 0. So I can neglect
+this first term on the
+
+right hand side.
+
+Similarly, the next term I've
+got, I've got something like
+
+veetil squared util squared,
+an util DV tilde Y. So again,
+
+I can neglect this term as
+being 2nd order small.
+
+And finally, I've got V tails
+multiplied by D utility. Why?
+
+And I've got you tilled by the
+utility? Why so again? The term
+
+on the third term on the right
+hand side is also small because
+
+everything is second order
+small, so I can neglect this
+
+term and so essentially I'm now
+left with this expression here.
+
+Is equal to 0, which is the
+expression that we saw on the
+
+slides previously. Now this is
+what's known as the transonic
+
+small perturbation equation,
+which I know that you covered
+
+with Doctor Bruce, but this is
+essentially the derivation of
+
+the transonic small
+perturbation equation.
+
+So again, please do consult the
+additional notes on Blackboard
+
+to see that derivation.
+
+Set a reminder.
+
+The way what we're doing, we've
+said that I've got you is equal
+
+to Infinity. Plus you tilled as
+well as V is equal to.
+
+Detailed.
+
+And eventually, if I input the
+small perturbations and I
+
+neglect 2nd order small terms, I
+end up with the expression that
+
+we saw on the slide, which is 1
+-- M Infinity squared, partial D
+
+utility X plus partial DB tilde
+Y is equal to 0.
+
+What can we do now? We're now
+going to suspend our
+
+consideration of compressible
+flow, and now we're going to go
+
+back to incompressible flow,
+which we're going to remain at
+
+for the rest of the lecture
+course. An if we say that we've
+
+got an incompressible flow, then
+that means that are marked
+
+number is going to be small.
+
+So if my M Infinity tends to 0.
+
+And of course I'm Infinity
+squared is going to tend to
+
+zero and say 1 -- 0 simply
+becomes one.
+
+And I'm left with.
+
+Del Squared Phi is equal to 0.
+
+OK, where I've rewritten my
+velocity perturbation you Tilden
+
+V tailed with some velocity
+potential Phi. So I've got some
+
+function Phi which encodes
+basically my streamwise and
+
+vertical velocity perturbations.
+
+Now, in practice for
+incompressible flow, we say
+
+typically that an Infinity is
+less than around .3.
+
+OK, in practical terms that is.
+
+And So what I'm left with is.
+
+Del squared five is equal to 0.
+
+Which is Laplace's equation.
+
+OK, so a quick recap
+on what we've done.
+
+OK, I've got.
+
+Some kind of slender wing
+like this.
+
+Alright, that shouldn't have
+been a bump. That should be
+
+smooth. 'cause that would be
+a rubbish wing.
+
+And I've got a freestream
+velocity of you Infinity.
+
+And I've got a lot of component
+V and velocity component you.
+
+So I say essentially that my
+new components blasty is equal
+
+to you Infinity plus some
+small perturbation you tilled.
+
+My V compatibility is
+equal to V tailed.
+
+And of course, I'm saying that
+these perturbations are small,
+
+so you till dawn you Infinity.
+
+I'm detailed on you Infinity are
+smaller than one.
+
+And the reason that we
+can say that is because
+
+we've got slender wings.
+
+OK, I have another question.
+
+Is the final result 2.27 at
+quarter only incompressible
+
+flow 2.27?
+
+Say a 2.27 is applicable to
+compressible flow. That's what's
+
+known as the Prantl Glauert
+equation, which you will have
+
+covered with Doctor Bruce.
+
+However, in the limit of M,
+Infinity tends to 0.
+
+We go from the parental glauert
+equation to Laplace's equation.
+
+Solar passes equation and
+Laplace's equation is only valid
+
+for incompressible flow.
+
+OK. Type rental flower is a
+correction for compressible
+
+flow Laplace equation for
+incompressible flow.
+
+OK, now to get from Navier
+Stokes to rans and then
+
+finally to Laplace's equation.
+We've made a number of
+
+assumptions and it's really
+really important that as
+
+engineers you remember what
+these assumptions are because
+
+of course your simulation is
+only going to be as good as
+
+your assumptions. So remind me
+what are the five assumptions
+
+that we've made in order to
+get to Laplace's equation?
+
+OK, the first one is
+incompressible. I'll give
+
+you the first one.
+
+Study OK, so I'm going to put
+that in brackets.
+
+The reason I'm putting that in
+brackets is becausw.
+
+The Rams equation itself.
+
+Is steady. So we've taken a
+steady equation, which is the
+
+Rams equation, and then we've
+simplified that, so I'll put
+
+steady in brackets. I've got
+irritational. Yep, that's
+
+correct.
+
+OK, so we're not going to
+consider any voltage
+
+fluctuations and therefore it's.
+
+No turbulence in visit.
+
+Excellent.
+
+2 dimensional as well.
+That's also correct.
+
+And small perturbations,
+yeah, perfect.
+
+So only if we can satisfy all
+of these assumptions will our
+
+analysis using Laplace's
+equation be satisfactory.
+
+OK.
+
+No. How can we therefore go
+about exploiting Laplace's
+
+equation to calculate pressure
+distribution on a particular
+
+error for geometry?
+
+Because at the end of the
+day, that's what we want to
+
+calculate. We want to
+calculate things like the
+
+lift that a particular
+aerofoil section will
+
+generate.
+
+OK, let's draw in.
+
+I'm going to draw a particular
+camber lines in my camber line
+
+is going to be in green. Is
+going to do something like that.
+
+And I get drawing now and
+wing geometry.
+
+Like this?
+
+And I'm going to have.
+
+A freestream velocity
+of you Infinity at
+
+some incidents Alpha.
+
+Align an wing section which is
+got a particular thickness
+
+profile. It's gotta camber line
+and it's also got an incident.
+
+So let's have a look at.
+
+What my various components of
+velocity are going to be?
+
+So in the vertical direction,
+my components have lost their
+
+going to be what?
+
+I've got a free stream last if
+you Infinity angle Alpha. So
+
+what's going to be the
+vertical component of
+
+velocity?
+
+OK, what's the?
+
+Baseflow component of the
+velocity in that direction you
+
+Infinity sign out for absolutely
+and then what else have I got?
+
+Other than the baseflow.
+
+I've also got a perturbation
+and So what is my vertical
+
+perturbation called?
+
+Detailed exactly.
+
+And so my horizontal components
+of velocity will be.
+
+You Infinity cause Alpha.
+
+Plus you tilt.
+
+OK. And the problem that we want
+to solve of course is what is
+
+going to be the pressure
+
+coefficient. For this
+particular flow.
+
+So to start with, let's look
+at Bernoulli's equation.
+
+Because of course we are
+dealing with an irrotational
+
+inviscid flow, so we can
+apply Bernoulli's equation.
+
+So essentially I've got P
+Infinity plus 1/2 bro. You
+
+Infinity squared is equal to at
+some point along the airfoil.
+
+It's going to be the static
+pressure P at a particular point
+
+plus 1/2 times rho U squared at
+that particular point an U
+
+squared. In this particular case
+is going to be the magnitude of
+
+the entire velocity vector.
+
+So if I want to find
+the pressure
+
+coefficient P -- P
+Infinity, let's write
+
+that down here.
+
+So I've got a P -- P Infinity.
+
+Is equal to half right?
+
+Infinity squared minus.
+
+Infinity. 'cause Alpha plus
+
+utils. Squared plus
+
+even finished eight.
+
+Sign out that plus.
+
+Detail squared.
+
+OK, so this is the overall
+magnitude of the velocity where
+
+I've got perturbations util and
+
+V tailed. So if I multiply that
+out, I've got 1/2.
+
+Right?
+
+Infinity squared. Minus
+Infinity squared.
+
+Come squad Alpha.
+
+Minus utile squared.
+
+One is to Infinity.
+
+Intel cause Alpha.
+
+What is your Infinity squared?
+
+Science, quite out fat.
+
+Minus the tail squared.
+
+Honest to you Infinity.
+
+Detailed sign Alpha.
+
+OK, so let's start hacking away
+at this. To simplify it a little
+
+bit. So I've got new Infinity
+
+squared. Minus 2 Infinity
+squared Co squared Alpha plus
+
+you Infinity squared sine
+squared Alpha. So of course
+
+infancies squared Cos squared
+Alpha plus University squared
+
+sine squared Alpha is equal
+to Infinity squared so that
+
+cancels.
+
+Now if I want to get the
+pressure coefficient, I
+
+can divide through by half
+ro you Infinity squared.
+
+So I've got my pressure
+difference P -- P Infinity
+
+on 1/2 row, you Infinity
+squared. My pen runs out.
+
+And that's going to be equal to.
+
+If I. Combine everything
+together. I've got minus two at
+
+this point. Also run out.
+
+Minus two, you told Cause Alpha.
+
+I have an Infinity.
+
+Which is this guy here?
+
+Minus two V tailed.
+
+Sign out fat on you Infinity.
+
+Minus. Util squared
+plus little squared.
+
+I bet you Infinity squared.
+
+So here's an expression for
+my pressure coefficients an
+
+it's written now in terms of
+my velocity perturbations.
+
+Now I'm going to make some
+further simplification because
+
+of course we're dealing only
+with small perturbations to the
+
+velocity, and so therefore that
+means that we're going to have
+
+our aerofoil only at modest
+angles of attack exactly apart.
+
+Angle Attack was large, we would
+expect to produce large
+
+perturbations to the velocity,
+and so our assumption of the
+
+perturbations being small is
+only going to be valid for small
+
+angles Alpha. And so I can make
+the approximation that the small
+
+angle Alpha cause Alpha is
+approximately equal to 1.
+
+And sign Alpha is approximately
+equal to 0.
+
+So if that's the case.
+
+Then I've got sign out for
+is approximately equal to 0.
+
+This guy goes.
+
+And I've got small perturbations
+squared here, so I've got
+
+something that's second order
+
+small. Util squared and veetle
+squared against being very small
+
+so that term goes as well.
+
+And so I'm left with my
+pressure coefficient. CP
+
+is equal to minus two. You
+tilled over you Infinity.
+
+So basically if I can calculate
+for my velocity perturbation, I
+
+can calculate from my pressure
+coefficients and of course if I
+
+can calculate for my pressure
+coefficient at all positions
+
+along the airfoil, then of
+course I can integrate that in
+
+order to get my lift.
+
+So this is very good news.
+
+To get the lift all we
+really need to do is we need
+
+to solve for you till.
+
+And as we said before, because
+we've got linear equations, we
+
+can write our velocity
+perturbations in terms of a
+
+potential, and so I can call
+that minus 2 on you Infinity.
+
+Partial defy. The axe
+
+fixed. Of course, if I write a
+velocity potential Phi, then my
+
+you component is defined X.
+
+And then the good news is.
+
+I've got here and generic
+Airfoil section which has
+
+some incidents Alpha. It's
+got some thickness profile
+
+and it's got a camber line.
+
+Because I've got linear
+equations, I can split my
+
+velocity perturbations up into
+contributions due to for
+
+example, camber contributions
+due to incidents, contributions
+
+due to thickness.
+
+So essentially, that's
+what we're going to do on
+
+the next page.
+
+We're going to split this an
+generic looking airfoil section
+
+up. I'm going to have an inch
+and influence of thickness,
+
+incidents and camber. So
+funny draw.
+
+And access here.
+
+I'm going to call this
+Axis Eater.
+
+I'm going to define Eater as my
+
+Y coordinate. Normalized by the
+Court of the Aerofoil, so Easter
+
+is just the non dimensional Y
+coordinate normalized by the
+
+cord. And I'm going to
+come up with.
+
+Streamwise coordinate.
+
+Which islands call Ann? I always
+get this confused. Is that
+
+exist? Oxeye or what is it?
+
+Sorry, I think it is.
+
+Like Psy, is going to be the X
+coordinate. Thank you, Isaac.
+
+Psy is the X coordinate
+normalized by the cord, so
+
+it's X on C.
+
+OK, so let me just rule in some
+dashed lines here.
+
+I'm going to call this line
+here. Sign is equal to 0 and
+
+this one. I'm going to talk site
+
+is equal to 1. So size equal to
+0 corresponds to the leading
+
+edge size equal to 1 corresponds
+to the trailing edge.
+
+Now what I want to do is I want
+to want to solve for the lift
+
+that is produced by some generic
+aerofoil section. So let me draw
+
+in a camberlain so there's
+something like this maybe?
+
+And it's got some particular
+thickness profile.
+
+Like that?
+
+And I've got some incidents.
+
+You can see at some angle Alpha.
+
+So I've got a airfoil with the
+camber line thickness profile
+
+on an incident Alpha and what
+I'm saying is by virtue of the
+
+fact that we've moved to the
+linear Laplace's equation
+
+rather than solving this rather
+tricky problem. Instead, what
+
+we can do is we can solve for
+the thickness profile.
+
+So for example, let's imagine we
+had a 12% thickness wing so EG
+
+for NACCO, AA12.
+
+This would be .06 and this would
+be minus .06.
+
+For example.
+
+In terms of my
+nondimensional coordinate
+
+eater.
+
+Then I can also have a flat
+plate, so here's my flat plate.
+
+Incident Alpha
+
+an eye can also have a camber
+line like this.
+
+So essentially I can solve
+for a velocity potential
+
+five, one for the thickness.
+
+I can solve for a potential
+fight too due to the incident
+
+Alpha. And I can solve for the
+potential 5 three due to the
+
+camber, and if I add.
+
+These three together.
+
+That is precisely the same as if
+I'd solved for the airfoil with
+
+incidents, thickness and camber
+to start with.
+
+So again, we can exploit
+linearity in order to add
+
+the velocity potentials.
+
+Produced by all of these three
+
+effects of. Thickness,
+incidents and camber.
+
+Now we're trying to solve
+Laplace's equation, which is
+
+of course a partial
+differential equation. What do
+
+we need in order to solve a
+partial differential equation?
+
+Boundary conditions absolutely.
+Now when we're solving the Rans
+
+equation. Let's say for example
+what boundary condition do we
+
+use for the airfoil?
+
+OK Ray is come up with
+improvements in no slip as as
+
+I zic both correct now where
+is the contradiction?
+
+Between patches come up with
+cognition, will talk about the
+
+condition later in the lecture,
+but to start with just as far as
+
+an solving, the Rams equation is
+concerned. We use the no slip
+
+boundary condition and the
+impermeability boundary
+
+condition. Now, what
+contradiction do we have?
+
+Given that we now trying
+to solve Laplace's
+
+equation to what Raeann
+Isaac of both said in
+
+terms of impermeability
+and no slip.
+
+Invested exactly so one of the
+assumptions that we've made in
+
+order to go from.
+
+One of the assumptions we made
+in order to go from the Rans
+
+equation to the Laplace equation
+is we've assumed that the flow
+
+is inviscid. Now the no slip
+boundary condition is.
+
+Essentially due to the effect of
+
+viscosity. And so our natural
+boundary condition, if you
+
+like is 1, which is due to
+viscosity. But we're now
+
+choosing to neglect viscosity.
+So what we need to do is we
+
+need to come up with an
+alternative boundary condition
+
+which will start with your
+called the linearized boundary
+
+condition. Because this is the
+boundary condition that
+
+applies to our linearized
+model of the flow. Now, who
+
+can think what the linearized
+boundary condition might be?
+
+There's a clue in Rey's
+previous response.
+
+Yes, excellent, very good.
+
+Indeed, so we can't. We still
+have the impermeability boundary
+
+condition, and therefore what
+that means is our linearized
+
+boundary condition must mean
+that the streamlines are
+
+tangential to the surface. So
+essentially at any particular
+
+point, the streamline remains
+tangential to the surface of.
+
+The aerofoil section.
+
+Now, we don't necessarily
+know what that velocity is
+
+going to be.
+
+And in fact.
+
+The velocity that we calculate
+at the surface, so sending the
+
+tangential glossy at the
+surface. What's that going to
+
+give me? Well, if we look back
+at our previous page.
+
+We can see that my pressure,
+sorry you can't see this, can
+
+you? You can see that my
+pressure coefficient CP is given
+
+my my velocity perturbation
+utils and we know that
+
+essentially at the surface of
+the airfoil, we're going to have
+
+tangential velocity and so
+therefore the tangential
+
+blasting which is tangential to
+
+the surface. Effectively,
+the magnitude of that tangel
+
+tangential velocity is what
+defines our pressure
+
+coefficients.
+
+And so by applying this
+linearized boundary condition
+
+by setting the velocity to be
+tangential at the surface,
+
+once we solve for that,
+that's going to give me the
+
+pressure coefficient, and
+therefore that's going to
+
+give me the unique lift that
+will be produced by a
+
+particular airfoil geometry.
+
+And So what we're going to do
+now is we're going to apply.
+
+The linearized boundary
+condition.
+
+So essentially, the
+linearized boundary
+
+condition tells me that.
+
+The velocity must be tangential
+to eat a prime where eater prime
+
+is DE to dixi. So essentially
+the tangents to the surface. So
+
+if I sketch this in.
+
+Imagine I've got the centerline
+of the airfoil like this.
+
+I've got a surface
+of the aerofoil.
+
+Say the distance between the
+center line and the surface is
+
+eater of sight.
+
+And I've got velocity
+which must be.
+
+Excuse me
+
+tangential to the surface and
+that's going to have components.
+
+Of the and you.
+
+Henry, why is the tangential
+velocity at the skin a
+
+linearized boundary condition?
+It's because it's a boundary
+
+condition for our linear
+equations of motion. So the real
+
+equations of motion, if you
+will, the Rams equation has a no
+
+slip boundary condition.
+
+But the linearized equations
+where we have no viscosity, and
+
+therefore we can have a slip at
+the surface is that the velocity
+
+must be tangential to the
+surface. That's why it's called
+
+a linearized boundary condition.
+
+OK, So what we're going to
+do now is some mathematical
+
+gymnastics.
+
+So what we're going to do is
+we're going to say that the
+
+tangent to the Surface DE to
+
+dixi. Is going to be equal to an
+
+tanaw? Of. They can.
+
+Angle of the velocity, so that's
+going to be equal to V on you.
+
+Now I can write my vertical
+components velocity V as being
+
+equal to U Infinity sign Alpha
+
+plus detailed. And why you
+component is unity cause
+
+Alpha. Plus you told us what
+we saw on the previous page.
+
+And say I can say that.
+
+That is approximately
+equal to you Infinity.
+
+Sign out for.
+
+Plus detailed.
+
+So I've got a large quantity,
+you Infinity and then sign out
+
+for. I know it's going to be
+small, so the first term on the
+
+top is small and I know that the
+tilled is small but on the
+
+denominator I've got you
+Infinity which is large and
+
+cause Alpha which is large. So
+I've got a large term and I've
+
+got you tilled, which is a small
+
+term. So essentially I can
+neglect this perturbation on the
+
+denominator so I can write that
+in terms of just simply you
+
+Infinity. If I make the
+
+assumption that. Cause Alpha is
+approximately equal to 1 and.
+
+Sign out fat. Is
+approximately equal to
+
+Alpha?
+
+Answer of course, if I say that
+sign after is approximately
+
+equal to Alpha, then you
+Infinity cancelled. So I've got
+
+Alpha plus detailed on you
+Infinity and this is my
+
+linearized boundary condition.
+
+Sir Henry the boundary condition
+is for the linear equation of
+
+motion and then we further
+linearized the boundary
+
+condition itself in order to get
+this expression here Alpha plus
+
+V till dawn you Infinity. So if
+you like it's a boundary
+
+condition for the linearized
+equation and then this
+
+particular form of the boundary
+condition has been further
+
+linearized, where we've assumed
+small perturbations V Tilden you
+
+tilled and small angle Alpha.
+
+Yes, I should have. Sorry
+they should have been tilled
+
+there. My apologies.
+
+Sorry bout that.
+
+And so essentially I can now
+write boundary conditions.
+
+For at my thickness profile, say
+for example an eater prime due
+
+to the thickness is going to be
+equal to this one on unity defie
+
+DY. For the incidents, of
+course, I know that my free
+
+stream is an angle Alpha, so
+I've got simply angle Alpha here
+
+and I can write that in terms of
+the velocity potential for my
+
+incidents and I can do the same
+thing for the canvas. So I've
+
+got the gradient of the camber
+line is equal to the linearized
+
+boundary condition written in
+terms of the velocity potential
+
+for the camber.
+
+Excellent, said Henry an
+Najah. Thank you very much for
+
+asking that question. That's
+exactly what I was just about
+
+to get onto. So can either of
+you think maybe why we've used
+
+a slightly different small
+angle approximation.
+
+For this boundary condition,
+then we use for the pressure
+
+coefficient.
+
+Um, is this one sort of more
+local in a way so so it it if
+
+you had different parts,
+Sierra fully really change its
+
+wares overall, in the other
+one that don't know that
+
+that's not it. So I'm thinking
+this purely from a
+
+mathematical perspective.
+Don't think about it from a
+
+physical perspective. Can you
+think about what what we did
+
+previously as we use the small
+angle approximation for the
+
+pressure coefficients and now
+we're using a small angle
+
+approximation for the
+linearized boundary condition,
+
+which tells us something about
+the velocity itself.
+
+No, not quite there yet.
+
+How does pressure
+vary with velocity?
+
+Different order of magnitude
+from Matias, yes, so pressure
+
+goes with velocity squared.
+
+So when we came up with our
+
+small angle approximation.
+Squared Lee, I like that. That's
+
+an excellent word I need to use
+that. Thank you. So when we
+
+considered the small angle
+approximation for the pressure
+
+coefficients. So let me go back.
+
+OK, we can see clearly
+Bernoulli's equation shows is
+
+that pressure is going to vary
+with things like you tilled
+
+squares or it's going to be
+squared Lee to use Palacios
+
+term and so we can therefore
+afford a coarser small angle
+
+approximation on the pressure.
+Because we know that whatever
+
+my small angle approximation
+is, I'm going to square it
+
+when I apply it to get the
+pressure coefficient.
+
+Here what we're doing is we're
+using a small angle
+
+approximation to rewrite a
+velocity potential. Sorry, I
+
+bought it perturbation, excuse
+me and of course, because this
+
+is a different order of
+magnitude, I'm going to use a
+
+slightly better small angle
+approximation to use the
+
+obtained the linearized boundary
+condition than I used for the
+
+pressure coefficient. So very
+impressed with all of you for
+
+asking that question, specially
+given it's early in the morning
+
+on Monday. So very well done and
+I need to write a note here,
+
+which is why we left this space.
+
+To say that CP is equal
+to minus 2 on you Infinity
+
+defined X.
+
+With cause Alpha is a popular
+
+one. And sign Alpha is
+approximately equal to 0.
+
+And the linearized
+boundary condition.
+
+Which is that the gradients of
+the airfoil section E to prime?
+
+Is equal to Alpha plus.
+
+Detailed on you Infinity.
+
+Which was obtained with.
+
+Cause Alpha is approximately
+
+equal to 1. And sign out that
+is approximately Alpha.
+
+But the important point is
+that pressure varies with
+
+you squared.
+
+So we kind of forward a
+coarser approximation.
+
+OK, let's take a 10 minute
+break so will resume at at
+
+take an 8 minute break just to
+make the numbers round to
+
+resume. At 10:05 an I'll stick
+around so he wants. Ask any
+
+questions I can answer
+questions.
+
+Add a question. Could you
+explain again why? If you have
+
+irritational flow you can then
+get rid of the the Reynolds
+
+stress terms. Yeah, so.
+
+So if we look, excuse me if I
+look at a turbulent flow, for
+
+example, what causes the
+velocity fluctuations while the
+
+velocity fluctuations are caused
+by vorticity fluctuations.
+
+OK without that being vorticity
+I can't induce a fluctuation.
+
+Because. Unless there's a
+boundary in some source of shear
+
+within the flow, the fluctuation
+must be due to fluctuating
+
+vorticity. And so there's no
+fluctuating vorticity. There can
+
+be no turbulence, and so if
+there's no turbulent, there can
+
+be no turbulent stresses.
+
+OK alright.
+
+Thanks.
+
+Oh yes, thank you.
+
+Have a thank you for the
+reminder. I've made it
+
+available to hope that
+you can access it now.
+
+Thanks the reminder.
+
+Excellent question, I'm I'm not
+a professor, I'm a doctor. It's
+
+to do with your. It's a
+hierarchical thing, so once you
+
+get a PhD, you become a doctor.
+
+And then in the UK there are
+four academic job levels, should
+
+we say so you start off as a
+lecturer, then a senior
+
+lecturer, then a reader, and
+then finally if you get
+
+promotion from reader to
+professor then you become
+
+professor. But it varies in
+
+different countries. So in
+the US, for example, when
+
+you start out, you're an
+assistant professor. Then
+
+you go through 10 years to
+become an associate
+
+professor before finally a
+full professor, and in
+
+Germany it's feudal. So to
+become a professor, someone
+
+has to retire. And then
+there's a bunfight to try
+
+and get the position of
+Professor so it changes
+
+depending on the country.
+
+Anyway, enough of that.
+
+Let's restart the lecture and
+what we're going to be doing is
+
+we're going to be looking at how
+we can try and.
+
+Exploits.
+
+Laplace's equation to solve for.
+
+General geometry if we want to
+design A particular wing. Now
+
+obviously one of the ways that
+we can solve linear equations is
+
+we can use singularity's and
+this is something that you are
+
+familiar with from second year
+aerodynamics. So in particular
+
+you can look at modeling
+airfoils using sources, or in
+
+particular because symmetric
+aerofoils. By using sources. So
+
+if I have some.
+
+Coordinate system like this.
+
+If I have a uniform
+flow of you Infinity.
+
+And I combine that with,
+let's say some source here,
+
+which I'll call an one and
+some source here, which I'm
+
+going to call M2.
+
+Then let's imagine that M1 is
+positive, so of course a radial
+
+source looks something like
+this. So if I've got a point
+
+source, then effectively.
+
+I induce a radial
+component of velocity.
+
+Which will call Q.
+
+On a particular radial position
+
+are. I can say that the radial
+velocity for my point source Q
+
+is equal to M / 2π R, where N
+is the source strength.
+
+So let's imagine that I have a
+positive source M1, so obviously
+
+I'm going to be emitting a
+radial component velocity
+
+outwards like this, so that's
+obviously going to deflect my
+
+uniform flow around the source.
+
+So I might expect streamlines to
+do something like this which are
+
+going to be deflected.
+
+If I have this as a negative
+source and a negative source is
+
+called isync, then essentially
+if I've got.
+
+Velocity which is coming towards
+the singularity, then that's
+
+going to deflect the streamlines
+back towards this particular
+
+source or sink. I could produce
+a symmetric airfoil shape like
+
+this, for example.
+
+Anne, any closed?
+
+Streamline.
+
+Can represent a surface.
+
+So for example, we can represent
+a family of aerofoils using such
+
+things, so for example.
+
+Both the solid and the dashed
+lines would both.
+
+The clothes streamline so they
+could both represent different
+
+surfaces. So using these two
+sources I can essentially
+
+represent a symmetric airfoil.
+Now this is great if I want to
+
+represent a symmetric aerofoil,
+but of course as engineers life
+
+would be pretty bland if all we
+could do was produce symmetric
+
+aerofoils so we need to think of
+a clever way to design generic
+
+airfoils where we might want to
+change the geometry in anyway we
+
+so choose for our particular
+application, whether that be for
+
+race, car or a wind turbine or
+UAV or whatever it might be.
+
+And so how can we do that? Well,
+what we're going to do is,
+
+rather than considering a point
+source. OK, so point source is a
+
+singularity at a particular
+
+point. I am going to consider a
+line source. OK, so let me draw
+
+a line source.
+
+So essentially my line. I have a
+singularity which is now a line
+
+rather than a point.
+
+And so my line can extend to
+
+Infinity and. Minus Infinity.
+
+And I've got a singularity all
+the way along this line.
+
+OK, and so of course what's
+going to happen is.
+
+At each infinitesimal portion of
+this line source, obviously the
+
+horizontal components. So
+Alexander effectively I've I've
+
+gotten infinitesimal point
+source at each point of this
+
+line. Obviously that's going to
+be radiating in all directions,
+
+but of course this point source.
+
+Immediately cancels the one
+immediately next to it so that
+
+the radio velocity outwards in
+that direction is cancelled by
+
+the radial velocity outward in
+that direction, such that the
+
+only components of velocity
+that are left are those which
+
+are going to be perpendicular
+to the line.
+
+OK.
+
+And the important thing here is,
+rather than having a source
+
+which has a source strength M
+instead, we now have a source
+
+strength of M per unit length.
+
+OK, so am now varies with a
+
+unit length. And so, as I say
+here, the horizontal components
+
+cancel because portions of the
+line source adjacent to one
+
+another. The horizontal
+components cancel such that were
+
+only left with components which
+are perpendicular to the line
+
+itself. So I'm.
+
+Only.
+
+Lost in a normal.
+
+Saline sauce.
+
+And now I've got a similar
+equation, so here I've got my
+
+velocity is M on 2π R. Now
+instead I've got my source
+
+strength effectively is
+multiplied by DX because for an
+
+infinitesimal portion of line of
+length DX, the source rank per
+
+unit length. Therefore if I want
+to convert that into a source
+
+drank, I multiplied by
+infinitesimal length DX an I end
+
+up with my velocity is equal to
+
+2π. To the DX, socially,
+I've got a differential
+
+equation which tells me what
+the infinitesimal velocity
+
+is induced by a portion of
+this line source.
+
+Now.
+
+Let's say consider.
+
+And infinitesimal portion
+of a line source.
+
+So I've got some infinitesimal
+portion of the line source which
+
+is M of X DX.
+
+And the important thing to note
+is that along my line source N
+
+can vary with X.
+
+So I don't need to have a
+constant line source per unit
+
+length along the line source.
+Instead, M can vary along the
+
+lines or so I could have a
+stronger source here in a weaker
+
+source there, or even I could
+have a region of negative M,
+
+which would be a region of sync
+here and a region of source
+
+there. In general, M can vary
+along the line source.
+
+So I've got a portion
+of line source M of XDX
+
+and this is of size DX.
+
+Course and what I want to know
+is what is the velocity induced
+

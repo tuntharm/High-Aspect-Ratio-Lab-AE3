@@ -1,0 +1,2000 @@
+OK, good morning everybody.
+
+An next week is Lab week,
+
+so I'm going to give the lab
+
+briefing in today's session.
+
+But one of the things which
+
+is going to be changed to the
+
+lecture I mentioned last week is.
+
+Becausw this course used
+
+to run in the first term.
+
+We used to cover more
+
+material ahead of lab Week.
+
+Due to the fact that obviously
+
+you have exams in January so that
+
+everything gets condensed towards
+
+the end of this second term.
+
+So what I'm going to do instead is
+
+I'm going to give you 2 lectures
+
+which are relevant to the lab
+
+that you'll be doing next week,
+
+so we're going to take a slight
+
+detour away from covering boundary
+
+layers and instead we're going to
+
+cover material which you will find
+
+relevant when you do the lab next week,
+
+so I hope that's OK.
+
+I think it's makes more sense from
+
+the perspective of making sure you
+
+know what you're doing for the lab,
+
+but I appreciate it is a bit of a
+
+disconnect from what we were doing.
+
+Last week's lecture, so apologies for that.
+
+So let's start with the lab briefing.
+
+Now, the lab that you'll be doing in this
+
+part of the course is called low speed
+
+flow past a high aspect ratio swept wing.
+
+Now we did some work in the summer 2020
+
+to make sure that this lab was going
+
+to be available to run remotely in the
+
+event of a second wave of coronavirus
+
+and that turned out to be quite a
+
+prescient decision because of course
+
+this lab will have to run remotely. Now.
+
+The way that it works is you will see
+
+in your calendars you have a Microsoft
+
+Teams meeting for the lab session,
+
+and So what you can do is if you
+
+will sign into the teams meeting.
+
+The GTA will be physically present
+
+in the Wind Tunnel laboratory,
+
+so in Windtunnel T2 and there's a
+
+computer that runs a Labview VI.
+
+Which controls the experiment and
+
+the wind tunnel,
+
+and you can control that computer
+
+remotely through the Microsoft Teams call.
+
+So if you sign into Microsoft Teams,
+
+you'll be able to take control
+
+of the computer in the lab,
+
+and if you control the computer in the lab,
+
+then you'll be able to adjust the
+
+wind speed and the wind tunnel angle
+
+of attack of the wing, etc etc etc.
+
+So just make sure you sign into the
+
+correct teams call and there will
+
+be a GTA at the other side of it.
+
+OK,
+
+now the lab is reasonably simple one
+
+we have a high aspect ratio swept
+
+Wing positioned in the wind tunnel.
+
+And we have a series of pressure
+
+tappings at three different stations,
+
+so this is called the Red Station.
+
+This one at the midspan is called the
+
+Yellow Station, and this station,
+
+close to the tip,
+
+is called the Green Station,
+
+and quite simply,
+
+what you will do is you will record
+
+the pressure distribution at these
+
+three different stations in response
+
+to the wing being inclined at
+
+three different angles of attack.
+
+Now each group will do a different
+
+angle of attack,
+
+and if you go onto the Blackboard
+
+page you will be able to find a.
+
+An Excel spreadsheet called Lab Group,
+
+incidences Dot XLSX and what that
+
+does is it tells you the incidences
+
+that each lab group will be doing.
+
+So you'll all do an incidence
+
+of zero degrees and then you'll
+
+do two other incidences.
+
+Let's say 5 degrees and 12 degrees.
+
+Something like this.
+
+So each group will have zero degrees
+
+and then two other incidences and that
+
+incidents will depend on the lab group urine.
+
+So please do consult this spreadsheet
+
+and look up the incidences that
+
+you're going to be doing in.
+
+The experiments now in the handout
+
+you can see the positions in
+
+terms of normalized X on C,
+
+where C is the cord of the airfoil.
+
+You can see the position of all of
+
+the pressure tappings for the green,
+
+the yellow and the Red Station as discussed.
+
+So you will be able to see the pressure at
+
+these three stations.
+
+It comes up on the Labview VI.
+
+You'll be able to record it,
+
+and in fact, if you go into the
+
+Blackboard page you will find.
+
+But there is an Excel spreadsheet
+
+which we have specifically designed
+
+for you to record this data.
+
+So please download all of these codes
+
+or sorry all of these files onto
+
+your computer and keep an eye out.
+
+In particular the Excel spreadsheet.
+
+This is the spreadsheet which will you
+
+can input the data for the pressure
+
+distribution at those different
+
+locations for the three stations.
+
+Now, in addition to measuring the
+
+pressure at these three positions as well,
+
+we also have wool Tufts attached
+
+to the trailing edge,
+
+and the leading edge of the wing, Ann.
+
+You're going to be expected to.
+
+We've got webcams that look
+
+at these wool Tufts.
+
+You're going to be expected to
+
+look at how the flow past these
+
+wool Tufts behaves in response to a
+
+sweeper right of angle of attack.
+
+So you start off at zero degrees
+
+of angles at can you increase
+
+the angle attack of the wing?
+
+And you expect it to look to see
+
+how the flow past these wool Tufts
+
+varies according to angle of attack.
+
+So that's what you're going to be
+
+expected to do during the lab itself.
+
+But ahead of the lab,
+
+there is some preliminary preliminary work
+
+that you're going to be required to do,
+
+and this preliminary work is
+
+covered in the handout,
+
+so please make sure you read the handout
+
+and carry out the preliminary work,
+
+one of which is you need to calculate
+
+the wind speeds that you need to
+
+set the wind tunnel four in order
+
+to produce a Reynolds number of
+
+5 * 10 to the five based on the
+
+root chord of the wing.
+
+So you need to workout exactly what?
+
+Setting,
+
+you're going to need to apply to the wind
+
+tunnel in order to get that Reynolds number.
+
+Now what is the objective of this lab,
+
+where the objective of this lab is
+
+to compare the real results that
+
+you obtained from the wind tunnel?
+
+2 results that are output from a panel code?
+
+And so the additional preliminary
+
+work that you're going to have to
+
+do involves running this panel code,
+
+and again you will be able to find all
+
+of the files that you need in order
+
+to run the panel code are available
+
+on the blackboards page for this lab,
+
+so please download those files and
+
+instructions for how to run the panel code
+
+are given in the second half of the handouts,
+
+so here are your instructions
+
+for running the panel code.
+
+You're going to be expected to do.
+
+This.
+
+Ahead of time.
+
+Now what you're going to do,
+
+of course.
+
+The reason that we've given you
+
+the incidences that each lab group
+
+is going to look at is we want you
+
+to run the panel code at precisely
+
+the same incidences as you will
+
+acquire the experimental data.
+
+So if your lab group has been told to do
+
+the experiment at 05 and seven degrees,
+
+then please make sure you run the
+
+panel code at 05 and seven degrees.
+
+OK, so that's why we've given you
+
+these incidences ahead of time. Now.
+
+The way that this lab is assessed
+
+is it's going to be assessed
+
+with an oral assessment. And I.
+
+Details of the oral assessment
+
+are again given in the handout.
+
+But essentially, the oral
+
+assessment will take place 1 1/2
+
+hours after lab session finishes,
+
+and you'll see that again in your
+
+timetable there will be 1/2 an hour slot
+
+in the timetable for the oral assessment.
+
+Now the way that I've chosen
+
+to assess this lab is,
+
+rather than all six of you in a
+
+lab group being assessed in one go.
+
+In 1/2 an hour slots,
+
+you're going to split yourselves
+
+up into groups of two students,
+
+an you're free to choose whoever
+
+you want your partner to be.
+
+So six of you will do the lab and then
+
+you'll be assessed in groups of two.
+
+So the first group of two will
+
+go for the first 10 minutes of
+
+the half an hour or assessment,
+
+then the next group of two will
+
+be the next 10 minutes,
+
+and then the final group of two
+
+will do the final 10 minutes,
+
+and so I want you to sign back into
+
+that team school where your assessment
+
+will be in your groups of two,
+
+and I want you to sign in at
+
+10 minute intervals.
+
+So that you can perform
+
+the assessment on your own.
+
+As a result of this, of course,
+
+we have a very strict time limit,
+
+and so I've instructed the GTA who's
+
+going to be assessing the oral to make
+
+sure that these time limits are enforced.
+
+So during the group presentation,
+
+if you talk for more than 10 minutes,
+
+I'm afraid the GTA will cut you
+
+off and you'll receive no marks
+
+for anything that you've missed,
+
+so you have to stick to the time limits.
+
+If you're in a group of five,
+
+then I suggest you do 1,
+
+two and one group of three would
+
+be my suggestion.
+
+OK,
+
+now in the oral assessment there are
+
+four objectives to the oral assessment.
+
+Each of these four objectives carry
+
+equal Marks and so given that
+
+you only have 1 1/2 hours between
+
+the end of the practical session
+
+and the start of the assessment,
+
+my strong suggestion to you
+
+is that in your group of two,
+
+one of you does 2 objectives and the
+
+other does the other two objectives.
+
+It doesn't matter which ones,
+
+but obviously you want to
+
+work efficiently and so.
+
+Dividing the work is going
+
+to be important now.
+
+You will get a group Mark.
+
+So in your group of two you will
+
+both receive the same mark.
+
+So if you're brilliant but
+
+your partner is rubbish,
+
+then you'll get a rubbish mark.
+
+So there is a strong incentive
+
+here to make sure.
+
+You work well as a team and you
+
+divide the work accordingly so that
+
+you're able to obtain a good mark.
+
+Now quite simply,
+
+there are four objectives
+
+an there as follows,
+
+so you're told to identify an
+
+explain the influence of sweep.
+
+An finite aspect ratio on the
+
+sectional lift coefficient slope.
+
+Secondly,
+
+with reference to the assumptions
+
+made in a panel code,
+
+identify where and why the
+
+panel code is a good
+
+approximation to reality.
+
+And similarly you need to identify
+
+where and why the panel code is not
+
+a good approximation to reality.
+
+OK, #3, observe and comment on the
+
+stalling behavior of a swept wing and
+
+explain why this behavior is or is not
+
+well modeled in the 3D panel code.
+
+And then finally you're asked to discuss
+
+the effects of altering the resolution
+
+of the panel code on its ability to
+
+predict the pressure distribution at
+
+these three sections of the wing.
+
+Say for example Objective Four is
+
+something that you can do as part of
+
+the preliminary work before Lab week
+
+next week you can play around with the
+
+panel code and you can play around
+
+with the resolution and see how that
+
+affects the solutions that you get.
+
+Now more information about the oral
+
+assessment is given in the handout.
+
+So in particular,
+
+the types of graphs that are going
+
+to be expected to produce in order
+
+to meet objectives 123 and 4K.
+
+So it's all given in the handout.
+
+Like I say in your groups of two,
+
+I would strongly suggest that one
+
+person handles two of these and
+
+the other person handles the other
+
+two of the objectives.
+
+Now the other thing that the
+
+handout says is that you will be
+
+given a maximum of five minutes.
+
+To give your presentation.
+
+So don't waste time.
+
+You've got four objectives,
+
+so you've got just over a minute
+
+for each objective,
+
+so make sure that you talk about.
+
+Anne,
+
+these four objectives in your
+
+presentation and then after
+
+the five minute presentation,
+
+there will be 5 minutes of Q&A
+
+and the purpose of the Q&A is for
+
+the demonstrator to give you the
+
+opportunity to perhaps obtain marks
+
+where you perhaps have neglected to
+
+include things in your presentation and
+
+also to test your understanding and
+
+then at the end of 10 minutes you're cut off.
+
+So if you talk for too long and you
+
+miss out on things on the markscheme,
+
+tough you've got to make sure
+
+that your presentation laughs.
+
+Exactly 10 minutes OK,
+
+and that's why I want you as groups of
+
+two to sign in in 10 minute intervals.
+
+So the first person signs in up exactly
+
+at the start time of assessment session,
+
+second group signs in 10 minutes
+
+later and then the third group
+
+signs in 10 minutes after that.
+
+OK,
+
+so there's going to be no
+
+time for you to overrun.
+
+OK, so all of this is available
+
+on the Blackboard page.
+
+As I say, you're going to do
+
+experiments on a swept wing,
+
+and the objective is to compare the
+
+experiments to the output of a panel code.
+
+And of course we've covered the
+
+operation of a panel code in
+
+the first part of the course.
+
+So what I propose doing for the
+
+remainder of today's lecture is
+
+looking at effects of finite
+
+aspect ratio and also swept wings,
+
+both of which are going to be
+
+relevant for this or assessment.
+
+So before we move on any
+
+questions about the lab.
+
+What atmospheric conditions did you assume?
+
+Calculate the speed,
+
+standard atmospheric conditions.
+
+OK, you'll be doing it in Wind tunnel T2 so.
+
+If you want,
+
+you can look at the weather
+
+forecast for the exact pressure,
+
+but you can use standard
+
+atmospheric pressure.
+
+Ann temperature.
+
+Any other questions?
+
+OK.
+
+So what we're going to do is we're
+
+going to do a sort of short lecture
+
+on finite aspect ratio wings.
+
+And then after that we're going
+
+to do a lecture on swept wings.
+
+Now, obviously the laboratory will
+
+assess your understanding of both swept
+
+wings and finite aspect ratio wings.
+
+So do feel free to read ahead
+
+in the notes if you say wish,
+
+but hopefully these two lectures should give
+
+you a good indicator of what's doing the lab.
+
+OK, so up until now we've been considering
+
+2 dimensional aerofoil sections,
+
+so from the perspective of a panel
+
+code we considered a 2 dimensional
+
+airfoil section and we've also been
+
+considering 2 dimensional boundary layers.
+
+Now, if I think of a 2
+
+dimensional aerofoil section,
+
+what does that mean?
+
+It means effectively I'm taking
+
+a slice through an infinite wing
+
+where I don't need to worry about
+
+tip effects or root effects.
+
+Now here is an example of
+
+a flow visualization,
+
+a very nice flow visualization of
+
+a lifting wing and this lifting
+
+wing has a finite aspect ratio.
+
+Are these slides on Blackboard?
+
+Let me make them available now.
+
+Good thinking.
+
+OK, they are now available on Blackboard.
+
+Thank you. Good reminder.
+
+OK, so. In a finite aspect ratio
+
+wing of course, the wing has a root.
+
+And the the wing also has.
+
+If we had a few slides, there would
+
+be a route and we also have a tip.
+
+And as you know,
+
+from second year aerodynamics we
+
+shed vorticity at the tip of a wing.
+
+So here is a very nice example of.
+
+An A wingtip vortex.
+
+Now in second year aerodynamics
+
+you considered a horseshoe vortex
+
+where you had effectively a model
+
+for the lifting wing as a bound
+
+Vortex line which was mounted along
+
+the quarter cord point of the wing.
+
+And then this bound Vortex line
+
+turned through 90 degrees to
+
+give you an two trading bosses.
+
+However,
+
+if you look carefully at the trailing
+
+edge in this flow visualization,
+
+you can see that in fact this
+
+tip Vortex is formed from.
+
+Vorticity or circulation that is shared
+
+over more than just the simply the
+
+tip of the wing so you can see here,
+
+for example,
+
+we get streamlines which are curved.
+
+We get some kind of circulation shed at
+
+the trailing edge all the way along the wing,
+
+and this eventually wraps itself
+
+up into a tip vortex.
+
+So rather than circulation
+
+being shared simply at the tip,
+
+in actual fact on a finite aspect ratio wing.
+
+Circulation is sheds all along
+
+the entire span of the wing,
+
+and usually this then wraps itself
+
+up into some kind of wingtip vortex.
+
+OK,
+
+So what we're going to do when
+
+we come onto this after lab week
+
+is we're going to come up with
+
+a better model for a wing,
+
+so rather than a single bound vortex
+
+line of constant circulation strength,
+
+capital gamma,
+
+we're going to come up with an
+
+alternative description for the lifting wing,
+
+which is based on.
+
+A variable circulation lifting
+
+line and this is what's known
+
+as the lifting line theory.
+
+And the lifting line theory enables
+
+us to model the fact that circulation
+
+is shared from wingtip to wingtip,
+
+not simply at the tips of the wings.
+
+So here is an example of a tip vortex.
+
+Bing shed from an aircraft,
+
+and as you can see,
+
+actually this tip vortex is formed
+
+due to the fact that we get roll
+
+up of circulation shed along the
+
+entirety of the length of this wing.
+
+And again, in this particular wing,
+
+cause this is attached to an
+
+aircraft and at the center of the
+
+span we have of course the fuselage.
+
+There is a route.
+
+To the wing as well as a tip to the wing,
+
+and so in general.
+
+Weighing that,
+
+we might consider there again to be
+
+both root effects and tip effects,
+
+and So what we considered up
+
+until now as a 2 dimensional wing
+
+section is only really relevant
+
+to a section of the wing that
+
+we might take at the mid span.
+
+K.
+
+And So what I'm going to do now
+
+is I'm going to. Change over to
+
+the notes and do a bit of a recap.
+
+Of what you saw in hopefully
+
+second year aerodynamics.
+
+So this is on page 47 of the notes.
+
+And I'm going to introduce you to
+
+the coordinate system that we're
+
+going to use when talking about
+
+wings of finite aspect ratio.
+
+So the streamwise coordinate is
+
+going to be the X coordinate.
+
+And the spanwise coordinate is
+
+going to be the Y coordinate.
+
+And in general, we're going to say
+
+that a wing has a semi span of S,
+
+which means that the full span of the
+
+wing is 2 S and it goes from Y is equal
+
+to minus S to Y is equal to positive S.
+
+And in general,
+
+we're going to consider.
+
+More complicated wings than
+
+simply rectangular. Things.
+
+And so in this example
+
+I've got a tapered win.
+
+OK, now one of the first things
+
+that we want to do if we're going
+
+to talk about a high aspect ratio
+
+Wing is we're going to want to
+
+discuss what we mean by aspect ratio.
+
+Now for a rectangular wing aspect
+
+ratio is relatively straightforward.
+
+We can simply say that the aspect
+
+ratio is the span divided by the cord.
+
+But in this case,
+
+where we have a more general wing planform,
+
+so here we have a tapered wing
+
+or cord is not a constant.
+
+So in fact our cord is a function of Y.
+
+Nope. Code is a function of Y.
+
+And So what we do in order to
+
+define a an aspect ratio is we
+
+need to define a mean chord.
+
+So in this particular case,
+
+the mean chord might
+
+look something like this.
+
+And so. This distance here.
+
+I'll call the main chord C bar.
+
+And so when we come to define an aspect
+
+ratio. The aspect ratio is going to be
+
+the span which is 2 S divided by the
+
+mean chord, which is C bar. OK, now.
+
+How do I define the mean chord well?
+
+The mean cord is defined in
+
+terms of the total an.
+
+Area of the wing planform.
+
+So if I say this.
+
+Wing has an wing area of Capital S.
+
+I can say that of course my wing area
+
+Capital S is going to be exactly the same.
+
+Of course as the wing area
+
+defined using the mean chord.
+
+So the mean cord is obviously see
+
+bar and say the area of a rectangle
+
+of 1 lengthy bar and the other
+
+length 2 S is going to be equal to.
+
+Two times the span semi span S * C bar.
+
+And so if I can define my wing area Big S.
+
+I can define my aspect ratio
+
+in terms of the semi span S.
+
+Squared divided by the wing area,
+
+which is Big S which is the same
+
+thing as saying 2S on cbar.
+
+OK so I can write my aspect ratio in
+
+terms of the wing area and the semi span,
+
+because often that's something
+
+we're going to know about.
+
+We're going to know about the wing area and
+
+we're going to know about the semi span,
+
+but we might not necessarily know what
+
+the mean cord is because we're given
+
+some particular core distribution.
+
+Now what you've seen up until now in second
+
+year aerodynamics is you've seen a single.
+
+Found Vortex line at the quarter cord point.
+
+Which is then shed at the
+
+wing tips to give us. Counter
+
+rotating para vortices like this.
+
+Kate, that's from second year admix.
+
+What we'll do in 3rd year aerodynamics
+
+is we're going to come up with a
+
+much more sophisticated model for
+
+a lifting wing, but nevertheless,
+
+this is what you've seen up until now.
+
+And for completeness, of course,
+
+if I've got a spanwise coordinate
+
+of X in that direction,
+
+a streamwise coordinate of X
+
+in that direction expand wise
+
+coordinate of why in that direction,
+
+then of course my zed is going
+
+to be out of the page.
+
+Insight, completeness.
+
+That is after the page.
+
+Now, physically,
+
+why do I have this tip vortex?
+
+Does someone want to explain
+
+why these tip vortices exist?
+
+The higher pressure on the lower
+
+surface of the wind pushes air around
+
+the tips on the upper surface.
+
+Yeah, excellent. Very good.
+
+Exactly what it is.
+
+So let's sketch a sort of three
+
+dimensional sketch now of a lifting wing.
+
+So forgive my drawing.
+
+OK, and then let's do the center of the
+
+wing is going to be something like this.
+
+And I've got an instant
+
+velocity of you Infinity.
+
+And as we correctly heard,
+
+obviously for this wing to be producing lift,
+
+I expect the pressure on the
+
+suction surface to below an.
+
+I expect the pressure on the
+
+pressure surface to be high,
+
+and so at the wingtip.
+
+Of course I have a.
+
+I'm desire for the air to
+
+equalize this pressure gradient,
+
+so I want to.
+
+Come from the region of high
+
+pressure on the lower surface.
+
+And equalize the fact that the
+
+pressure is low on the upper surface.
+
+And I would expect to see this at both tips.
+
+As follows, so of course if I
+
+combine this motion with an instant
+
+free stream of you Infinity.
+
+This is why we get some kind
+
+of vorticity at the wingtip.
+
+Now, what effect is this going to have on?
+
+The stream lines very close to.
+
+The wing OK close to the center of the wing.
+
+I would expect the streamlines to just.
+
+Follow from leading edge to trailing
+
+edge and I'm going to have the same
+
+thing on the pressure surface,
+
+which I'm going to give a red color too.
+
+And the suction surface,
+
+which is the top surface I'm
+
+going to give a green color.
+
+I would expect to see.
+
+Streamlines following from
+
+leading edge to trailing edge.
+
+But what do we think is going to happen?
+
+Close to the tip as a result of
+
+the fact that I've got this.
+
+Desire to equalize the pressure from the
+
+pressure surface to the suction surface.
+
+Any ideas as to what will happen to the
+
+streamlines on the suction surface?
+
+So on this top surface of the wing?
+
+There's going to, Adrian says
+
+there's going to be a spanwise
+
+velocity component, correct?
+
+And in which direction is it
+
+going to be towards the center of
+
+the wingers against be outbound?
+
+Yeah, absolutely. So this is going to be
+
+for the suction surface is going to deflect
+
+the streamlines to be moving inbound.
+
+And of course, on the pressure surface
+
+we're going to have the opposite effect.
+
+We're going to have streamlines moving.
+
+With an outbound spanwise component.
+
+OK, so clearly on the pressure surface
+
+the streamlines are going to be moving
+
+towards the tip in order to then.
+
+I move from the region of high pressure.
+
+The major low pressure and then that
+
+gives us an inbound spanwise component on
+
+the stream lines on the suction surface.
+
+Now, if you recall in our lecture last week,
+
+we looked at the structure of a boundary
+
+layer. And I did a little sketch.
+
+Where are we?
+
+So I drew this little sketch of
+
+a boundary layer and whilst the
+
+freestream velocity is always
+
+inclined with the X direction,
+
+so we have a free stream velocity,
+
+you Infinity going in the X
+
+direction within the boundary layer.
+
+We noted that there might be a
+
+spanwise component of velocity
+
+and this spanwise component of
+
+velocity within the boundary layer.
+
+An example of why we might have
+
+this is because if we are close
+
+to the wingtip this spanwise
+
+components have lost the exists.
+
+Due to the fact that I've got
+
+tip vortices and the streamlines
+
+are curved due to the pressure
+
+difference between the pressure
+
+surface and the suction surface.
+
+Say.
+
+So what we have here this deflection
+
+of the streamlines can manifest itself
+
+as a mean component of W within
+
+the boundary layer along the wing.
+
+Now let's think about how
+
+a wing works in reality.
+
+Say. There we go, so I have
+
+some flow you Infinity.
+
+Incident on some. Wing like this?
+
+I'm sure you've seen these kind of CP
+
+distributions which we see along the wing.
+
+And if I have X on C.
+
+So an X coordinate which is a
+
+member of Streamwise coordinate
+
+normalized by the Court of the wing.
+
+So of course this will go from zero to 1.
+
+We've said that the suction surface
+
+I've donated with Green an, so I might
+
+expect to see something like this.
+
+On the suction surface.
+
+And perhaps something like
+
+this on the pressure surface?
+
+Answer By virtue of the fact that the
+
+pressure is lower on the suction surface.
+
+Than the pressure surface.
+
+This pressure difference if I integrate
+
+it from leading edge to trailing
+
+edge gives me my sectional lift.
+
+So if I extend my axes at down like this.
+
+And can we get from zero to 1?
+
+You can see that I get if I look at
+
+the difference between the suction
+
+surface and the pressure surface.
+
+So this gives me my lift.
+
+As a function of Streamwise position,
+
+I can see that this reaches a maximum,
+
+perhaps at this location here.
+
+So maybe somewhere close to the quarter
+
+Cord point is where I see the maximum
+
+difference between the pressure
+
+on the suction surface versus the.
+
+Pressure on the pressure surface and so.
+
+Maybe at this location is where I
+
+see the maximum sectional lift.
+
+So I might expect to see a plot
+
+that looks something like this.
+
+Well, this is L prime of XL
+
+Prime is my sectional left.
+
+So in general, obviously the lift varies
+
+from leading edge to trailing edge.
+
+Due to the fact that I've got
+
+these different CP distributions
+
+on the section of the wing.
+
+With some maximum located perhaps at the
+
+quarter cord point or somewhere nearby.
+
+Now how can we go about modeling this?
+
+So what you did in second year aerodynamics
+
+is you modeled this effect if you will.
+
+Anne. Of the left varying from leading edge
+
+to trailing edge, you modeled all of this.
+
+With a single bound vortex line.
+
+OK, and this obviously has a circulation
+
+strength which is commensurate with the
+
+total lift which we produce by the wing.
+
+Now why can you model this lift
+
+with a bound vortex line? Well.
+
+Let's think about this for a second.
+
+What I'm going to do is I'm going to take.
+
+The curl of the Navier Stokes
+
+equation so effectively I'm going
+
+to take Navier Stokes equation.
+
+And I need to take the curl of it.
+
+OK so grad cross Navier Stokes equation.
+
+And if I do that, I end up with
+
+this equation. So D, Omega, DT.
+
+Where Omega is the vorticity vector.
+
+Equals aiming adult grad operating on you?
+
+Plus knew. Grand Squared a mega.
+
+Or Alternatively, if I rewrite
+
+that intensive notation,
+
+I can write that as the Amiga I DT.
+
+Plus you J. The image I DXJ is it
+
+going to Ameca J. Partial DUI DXJ
+
+plus knew. DT am I on. DXJ DXJ
+
+OK so a question. When I look at this.
+
+Curl of the Navier Stokes
+
+equation and I compare it with the
+
+Navier Stokes equation itself.
+
+Which term from Navier Stokes is missing?
+
+OK, so the pressure term absolutely.
+
+Why is the pressure term missing?
+
+Well, if I take the curl of pressure and
+
+pressure is of course a normal stress,
+
+then obviously a normal
+
+stress has zero curl and so.
+
+In the this, which is known
+
+as the vorticity equation.
+
+The pressure term disappears.
+
+Now what does that tell us?
+
+That tells us that effectively I can consider
+
+vorticity to be an analogue to pressure.
+
+So essentially where my vorticity changes,
+
+I would expect the pressure to change,
+
+and indeed if you think about a vortex,
+
+a vortex core is a region
+
+of localized low pressure,
+
+and So what I can do is I can model pressure.
+
+By instead modeling the bound vorticity.
+
+The bound vorticity to a wing,
+
+and So what you did in second year
+
+aerodynamics is you modeled the total
+
+lift with a single bound vortex.
+
+But what I'm going to do now is instead of
+
+modeling the total lift with a bound vortex,
+
+I'm going to model this variable
+
+lift so from leading edge to trailing
+
+edge with bound vorticity but bound
+
+vorticity of a different strength.
+
+OK, so if I.
+
+Again, follow down here.
+
+Then here I've got the leading edge.
+
+Anne. Here I've got the trailing edge.
+
+And at this point I've got.
+
+My region of maximum lift,
+
+which we said was somewhere
+
+around the quarter core
+
+points or something like this.
+
+Then what I can do is I can model
+
+the fact that my lift increases and
+
+then decreases by adding in bound
+
+vortex lines of different strength.
+
+OK, so I can have bound vortex lines
+
+which look something like this.
+
+And the closer together these
+
+bound vortex lines are,
+
+then the steeper the gradient is
+
+going to be of the sectional lift.
+
+And So what was going on is each
+
+of these bound vortex lines has an
+
+increased circulation strength.
+
+To reflect the fact that I have an
+
+increased sectional lift as I move from
+
+the leading edge to my point of maximum lift.
+
+And then downstream of this point,
+
+of course, my bound Vortex lines will start
+
+to have diminishing circulation strength.
+
+And of course.
+
+They might be further spaced apart.
+
+To reflect the fact that.
+
+The gradient of my.
+
+Sectional lift starts to taper off
+
+as I approach the trailing edge.
+
+So. Each of these are bound vortex lines.
+
+And I'm going to give them.
+
+The expression gamma Y.
+
+So this is a small lower case gamma
+
+to reflect the fact that this is
+
+circulation intensity per unit length.
+
+And of course these extend
+
+from wingtip to wingtip.
+
+And the Y indicates that they are
+
+bound in the spanwise direction.
+
+Because remember in our coordinate system,
+
+we've got streamwise is given by X.
+
+And spanwise is given by Y.
+
+On effectively, these bound vortex lines.
+
+Can be thought of as being analogous
+
+to isobars due to the fact that we can
+
+think of both vorticity and pressure
+
+as being analogous to one another.
+
+And so these are the way that we can
+
+model essentially the pressure on the
+
+wing from leading edge to trailing edge.
+
+Now all you effectively did
+
+in second year aerodynamics.
+
+When you use a single horseshoe vortex
+
+like this is you integrate all of
+
+these bound vortex lines from leading
+
+edge to trailing edge Ann model.
+
+This distributed load with instead a
+
+single vertex line or a point load.
+
+OK, so this is how we can model the
+
+fact that the pressure varies from
+
+leading edge to trailing edge by having
+
+these bound vortex lines or isobars.
+
+And say what you saw, as I say in.
+
+Secondary dynamics where you have
+
+this bound vortex capital gamma.
+
+Essentially you just have the
+
+integral from the leading edge.
+
+To the trailing edge.
+
+Of all of those bound vortex
+
+lines that we've discussed.
+
+So our picture, now that we've added
+
+in these bound vortex lines gamma Y.
+
+Is slightly more complex in that we
+
+have if I just do a semi span of a wing.
+
+So again, here's my streamwise coordinate X.
+
+My spanwise coordinate why
+
+and if I have some?
+
+Wing like this for example.
+
+I now have various bounds.
+
+Vortex lines gamma Y.
+
+And at the tip we shared.
+
+Streamwise Vortex line gamma X.
+
+Now. What is this?
+
+Why does the Vortex Legislation
+
+Act as an analogue to isobars OK?
+
+So if I take the navier Stokes equations,
+
+the Navier Stokes equations includes
+
+a pressure term. OK so I have du.
+
+DT is equal to minus one anro grad.
+
+P Plus knew del squared you OK this
+
+is navier Stokes. Find out now.
+
+Take the curl of the Navier Stokes equations
+
+so I take curl of the left hand side is
+
+equal to curl of the right hand side.
+
+I end up with this equation which
+
+is known as the vorticity equation
+
+and as you can see in the vorticity
+
+equation there is no pressure.
+
+There is no pressure gradient term,
+
+and so essentially the pressure
+
+information from Navier Stokes.
+
+Is effectively contained
+
+within the vorticity.
+
+Because it simply must be by
+
+virtue of the fact that taking the
+
+curl of the Navier Stokes,
+
+I take the curl of something which
+
+contains information about pressure,
+
+and we know that Navier Stokes does indeed
+
+contain information about pressure.
+
+Yet the curl of that does not
+
+contain information about pressure,
+
+and so therefore my quantity Omega
+
+must contain information which is
+
+relevant to pressure and so effectively
+
+my vorticity and my pressure or
+
+analogous quantities to one another.
+
+So again, as I say,
+
+if you think about a vortex,
+
+they think about a tornado as an example.
+
+The center of the Vortex is a
+
+region of very very low pressure.
+
+And so the pressure is clearly
+
+related to vorticity that we can
+
+mathematically show that vorticity
+
+and pressure vary with one another.
+
+And So what you did in second
+
+year aerodynamics is you modeled
+
+a pressure difference.
+
+I lift with a single bound vortex line,
+
+so you had no trouble.
+
+Of course,
+
+in second year modeling lift
+
+with circulation.
+
+Now we're doing the same thing we're
+
+modeling rather than bulk lift,
+
+which is essentially the integral
+
+of the pressure difference from
+
+leading edge to trailing edge.
+
+What we now modeling is we're
+
+modeling the pressure as a function
+
+of streamwise position.
+
+With bound circulation lines
+
+and so essentially,
+
+each of these lines of
+
+constant circulation strength.
+
+Must relate to a line of constant pressure,
+
+and so we're moving from
+
+leading edge trailing edge.
+
+We're moving along a pressure gradient,
+
+which is why our lift increases from
+
+leading edge up to some maximum points
+
+in a way that you're familiar with.
+
+Having seen these sorts of CP distributions
+
+in previous years aerodynamics.
+
+OK so I have some.
+
+Found circulation gamma of Y and of
+
+course we know that a circulation gamma.
+
+As we know, is a closed line integral of UDL.
+
+And same I found Vortex lines which how are
+
+circulation intensity and therefore have
+
+dimensions of circulation per unit length.
+
+So these bounds.
+
+Vortex lines gamma Y must have a
+
+diamond dimension of velocity.
+
+Now of course, what is the relevant
+
+velocity that we have on a wing?
+
+Well, if I have a wing exposed
+
+to some velocity. Big you.
+
